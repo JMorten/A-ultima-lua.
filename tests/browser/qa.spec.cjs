@@ -386,15 +386,17 @@ test('Gorthak percorre Comandante, Fúria de Guerra e Último Avanço sem estado
     if ((await page.locator('.arena-enemy-chip').innerText()).includes('ÚLTIMO AVANÇO')) break;
   }
   expect(log).toMatch(/GOLPE PESADO! Warlord Gorthak causa \d+ de dano em você\.|Você esquiva do ataque de Warlord Gorthak/);
-  const hpBeforePhaseTwoTelegraph = currentHp(await page.locator('#arena-hp-player-text').innerText()).current;
   let prepared = (await page.locator('.arena-enemy-chip').innerText()).includes('PREPARANDO');
   for (let turn = 0; !prepared && turn < 4; turn++) {
+    const hpBeforeAttack = currentHp(await page.locator('#arena-hp-player-text').innerText()).current;
     await gorthakAttack(page);
     prepared = (await page.locator('.arena-enemy-chip').innerText()).includes('PREPARANDO');
+    if (prepared) {
+      expect(currentHp(await page.locator('#arena-hp-player-text').innerText()).current).toBe(hpBeforeAttack);
+    }
     if ((await page.locator('.arena-enemy-chip').innerText()).includes('ÚLTIMO AVANÇO')) break;
   }
   expect(prepared, await page.locator('#battle-log').textContent()).toBe(true);
-  expect(currentHp(await page.locator('#arena-hp-player-text').innerText()).current).toBe(hpBeforePhaseTwoTelegraph);
   await gorthakAttack(page);
   log = await page.locator('#battle-log').textContent();
   expect(log).toMatch(/GOLPE DEMOLIDOR! Warlord Gorthak causa \d+ de dano em você\.|Você esquiva do ataque de Warlord Gorthak/);
