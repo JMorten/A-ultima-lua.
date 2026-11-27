@@ -741,6 +741,34 @@
       "estado_aprovacao": "aprovado_QA_playtest",
       "origem": "repositório",
       "evidencia": "commit 1e85b91; auditoria final das Trincheiras"
+    },
+    {
+      "id": "ART-P2-ARENA-V31-ORIGINAL",
+      "area": "Galeria/Pântano Podre",
+      "caminho": "QA/Missao_64_Pantano_V31/pantano_arena_v3_1_original_aprovada.png",
+      "sha256": "DF42A52841C05B6069161ECA7458177315F8C1A1031044344D5C5C6B3A098862",
+      "dimensoes": { "largura": 1672, "altura": 941 },
+      "formato": "PNG",
+      "modo": "RGB",
+      "transparencia": { "presente": false },
+      "versao": "V3.1_original",
+      "estado_aprovacao": "aprovado_para_QA; Safari_fisico_pendente",
+      "origem": "proposta gerada na Missão 63.1, aprovada na instrução da Missão 64",
+      "evidencia": "SHA-256; relatório 63.1; relatório 64; commit 3e42ae1"
+    },
+    {
+      "id": "ART-P2-ARENA-V31-WEBP",
+      "area": "Galeria/Pântano Podre",
+      "caminho": "assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+      "sha256": "BDFB348A393C75911D5789C9372CDB69274E5D985507D607E5AFDDB922636180",
+      "dimensoes": { "largura": 1672, "altura": 941 },
+      "formato": "WebP",
+      "modo": "YUV420",
+      "transparencia": { "presente": false },
+      "versao": "V3.1_QA_otimizada",
+      "estado_aprovacao": "derivado_tecnicamente_validado_QA; Safari_fisico_pendente",
+      "origem": "derivado do ART-P2-ARENA-V31-ORIGINAL por FFmpeg/libwebp quality 88",
+      "evidencia": "SHA-256; SSIM 0,981256; relatório 64; commit 3e42ae1"
     }
   ]
 }

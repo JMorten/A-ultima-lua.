@@ -1,5 +1,9 @@
 # Histórico de desenvolvimento
 
+## Adendo verificável — Missão 64
+
+- **2026-11-27:** a arena refinada V3.1 do Pântano, aprovada na instrução da missão, foi preservada como PNG e integrada em WebP no commit `3e42ae1` da branch isolada `feature/pantano-v3-1-qa-m64`. Testes locais Node 196/196, Chromium 87/87 e Pântano 24/24 passaram. O conteúdo QA respondeu HTTP 200 com hashes coincidentes e smoke interativo aprovado; Safari físico permanece pendente. Detalhes no [relatório 64](../../QA/Missao_64_Pantano_V31/RELATORIO_MISSAO_64.md).
+
 ## Crônicas verificáveis
 
 - **2026-09-29:** QA Debug isolado e mecânicas do Senhor do Pântano entram no histórico versionado.

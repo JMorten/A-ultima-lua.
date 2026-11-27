@@ -1,5 +1,13 @@
 # Próximos passos
 
+## Missão 64 — pendências atuais
+
+1. Testar a arena V3.1 e os seis inimigos no Safari de um iPhone físico, incluindo fluidez e legibilidade.
+2. Obter metadados administrativos do deployment Cloudflare quando a integração estiver disponível; o conteúdo e os hashes já foram verificados por HTTPS.
+3. Decidir promoção à produção somente após o playtest humano e autorização específica. O QA está em `feature/pantano-v3-1-qa-m64`; `main` não foi alterada.
+
+O snapshot anterior abaixo é histórico e não descreve esta branch.
+
 **Snapshot:** 2026-10-28 — Missão 37.
 
 ## Concluído localmente

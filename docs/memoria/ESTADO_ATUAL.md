@@ -1,5 +1,9 @@
 # Estado atual
 
+## Missão 64 — arena V3.1 do Pântano em QA
+
+No worktree isolado `feature/pantano-v3-1-qa-m64`, base `f59f554`, o commit funcional `3e42ae1` preservou o PNG aprovado e integrou uma derivação WebP como fundo do Pântano. Node 196/196, Chromium 87/87, seis inimigos em quatro larguras 24/24, HTTP/hashes públicos e smoke interativo remoto passaram. QA: https://feature-pantano-v3-1-qa-m64.a-ultima-lua-qa.pages.dev/ . Safari/iPhone físico e metadados administrativos Cloudflare continuam pendentes; produção não foi alterada. Ver [relatório 64](../../QA/Missao_64_Pantano_V31/RELATORIO_MISSAO_64.md). O snapshot de 2026-10-28 abaixo é histórico e não descreve este worktree.
+
 **Snapshot operacional:** 2026-10-28 — Missão 37.
 **Checkout principal em preparação:** `D:\Projetos\01_JOGOS\A_Ultima_Lua`.
 **Branch:** `integration/floresta-uivante-v2`.

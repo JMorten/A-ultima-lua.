@@ -1,5 +1,15 @@
 # Decisões e estados
 
+## DEC-2026-11-27-P2-ARENA-V31 — Arena refinada do Pântano
+
+- **Área:** Galeria / Cartografia.
+- **Estado:** aprovado para integração experimental e QA; aprovação física Safari pendente.
+- **Descrição:** usar a proposta `pantano_arena_v3_refinada_01.png` da Missão 63.1 como fundo do Pântano, preservando a arena V2 e o primeiro conceito V3. A derivação WebP otimizada é o asset ativo apenas na branch QA da Missão 64.
+- **Justificativa:** a direção visual foi aprovada explicitamente na instrução da Missão 64; a otimização reduz o peso sem perda perceptível nas evidências locais.
+- **Fonte:** instrução do responsável na Missão 64; [relatório técnico](../../QA/Missao_64_Pantano_V31/RELATORIO_MISSAO_64.md); commit `3e42ae1`.
+- **Arquivos afetados:** `src/game.js`, `assets/images/backgrounds/pantano_podre_arena_v3_1.webp`, PNG aprovado preservado em `QA/Missao_64_Pantano_V31/`.
+- **Relação:** sucede a proposta pendente da Missão 63.1; não aprova promoção à produção.
+
 Registros desta V1 usam datas somente quando confirmadas por commit ou relatório. `Não determinada` significa que a evidência disponível não permite fixar a data da decisão humana.
 
 Um commit ou teste comprova implementação e comportamento, mas não comprova sozinho aprovação artística ou de game design. Quando a aprovação veio do responsável durante uma missão, a fonte é indicada como `instrução do responsável`; os commits e relatórios associados servem como evidência técnica complementar.
