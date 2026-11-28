@@ -1,5 +1,9 @@
 # Estado atual
 
+## Missão 66 — refinamento de interface (nível A)
+
+Branch `feature/ui-refinamento-m66`, base `e0a24d0`. Somente apresentação: `styles/game.css`, `index.html` e fontes OFL locais em `assets/fonts/`; `src/game.js`, mecânicas, saves e artes inalterados. Corrige os quatro P0 da auditoria M65 (abas fora da tela, contraste do Atacar, inventário a 320 px, zoom bloqueado) e itens de baixo risco do nível A. Node 196/196 e Chromium 87/87 antes e depois. Safari/iPhone físico, push e preview QA pendentes. Ver [relatório 66](../../QA/Missao_66_UI_Refinamento/RELATORIO_MISSAO_66.md) e [HANDOFF](../../QA/Missao_66_UI_Refinamento/HANDOFF.md).
+
 ## Missão 64 — arena V3.1 do Pântano em QA
 
 No worktree isolado `feature/pantano-v3-1-qa-m64`, base `f59f554`, o commit funcional `3e42ae1` preservou o PNG aprovado e integrou uma derivação WebP como fundo do Pântano. Node 196/196, Chromium 87/87, seis inimigos em quatro larguras 24/24, HTTP/hashes públicos e smoke interativo remoto passaram. QA: https://feature-pantano-v3-1-qa-m64.a-ultima-lua-qa.pages.dev/ . Safari/iPhone físico e metadados administrativos Cloudflare continuam pendentes; produção não foi alterada. Ver [relatório 64](../../QA/Missao_64_Pantano_V31/RELATORIO_MISSAO_64.md). O snapshot de 2026-10-28 abaixo é histórico e não descreve este worktree.

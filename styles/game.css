@@ -1,3 +1,7 @@
+/* M66 — fontes locais (OFL 1.1; ver assets/fonts/README.md). Substituem o CDN do Google Fonts. */
+@font-face{font-family:'Cinzel';src:url('../assets/fonts/cinzel-latin-var.woff') format('woff');font-weight:400 900;font-style:normal;font-display:swap;}
+@font-face{font-family:'EB Garamond';src:url('../assets/fonts/eb-garamond-latin-var.woff') format('woff');font-weight:400 800;font-style:normal;font-display:swap;}
+@font-face{font-family:'EB Garamond';src:url('../assets/fonts/eb-garamond-italic-latin-var.woff') format('woff');font-weight:400 800;font-style:italic;font-display:swap;}
 
   :root{
     --bg-deep:#0a090d;
@@ -843,4 +847,102 @@
 
 @media(max-width:700px) and (max-height:650px){
  .combat-active .battle-arena.arena-battlefield{--stage-height:clamp(110px,22vh,145px);--stage-height:clamp(110px,22dvh,145px);}
+}
+
+/* =====================================================================
+   M66 — Refinamento de interface, nível A (auditoria M65).
+   Somente apresentação: nenhuma regra abaixo altera mecânica, estado ou arte.
+   Ordem: tokens → contraste/estados → foco → navegação mobile → combate →
+   território → inventário → atributos → ajustes de toque.
+   ===================================================================== */
+:root{
+  --on-blood:#f3e9d2;          /* texto sobre --blood: 7,03:1 */
+  --blood-text:#d65a70;        /* texto vermelho em painéis: 4,9:1 (#161219) / 4,6:1 (#1e1822) */
+  --mana-text:#86a3cf;         /* texto azul de habilidade: 6,7:1 (#1e1822) */
+  --locked-bg:#3a1a22;         /* ação primária travada (turno do inimigo) */
+  --locked-fg:#cdbfa6;         /* 8,6:1 sobre --locked-bg */
+  --disabled-fg:#a89c88;       /* 6,4:1 sobre --bg-panel-alt */
+  --focus-ring:#c7a45c;
+  --nav-h:56px;
+}
+
+/* ---------- Contraste: texto sobre vermelho-sangue ---------- */
+.action-btn,.enter-map-btn{color:var(--on-blood);}
+.pick-btn:hover{color:var(--on-blood);}
+.action-btn.secondary{color:var(--bone-dim);}
+
+/* ---------- Texto vermelho e azul legíveis ---------- */
+.title-eyebrow,.class-tag,.hud-name span,.map-sub,.boss-tag,.battle-log .log-bad,
+.unequip-btn,.consumables-board h4,.status-class,.notif-card .n-eyebrow{color:var(--blood-text);}
+.skill-btn{color:var(--mana-text);border-color:var(--mana);}
+.battle-log .log-mp{color:var(--mana-text);}
+
+/* ---------- Estados desabilitados: legíveis sem opacidade ---------- */
+.action-btn:disabled{opacity:1;background:var(--locked-bg);color:var(--locked-fg);}
+.action-btn.secondary:disabled{background:transparent;color:var(--disabled-fg);border-color:var(--line-soft);}
+.skill-btn:disabled,.combat-active .skill-btn:disabled{opacity:1;color:var(--disabled-fg);border-color:var(--line);border-style:dashed;}
+.skill-btn:disabled small{color:var(--bone-dim);}
+.consumable-btn:disabled{opacity:1;color:var(--disabled-fg);border-color:var(--line);}
+.small-btn:disabled{opacity:1;color:var(--disabled-fg);border-color:var(--line-soft);border-style:dashed;cursor:not-allowed;}
+
+/* ---------- Foco visível (teclado) ---------- */
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;}
+.tab-btn:focus-visible{outline-offset:-3px;}
+
+/* ---------- Território: objetivo e CTA antes das poções ----------
+   Somente quando a tela de território está aberta (botão Explorar presente). */
+#content:has(> .back-link):has(> .explore-box .enter-map-btn[onclick^="explorarMapa"]){display:flex;flex-direction:column;}
+#content:has(> .back-link):has(> .explore-box .enter-map-btn[onclick^="explorarMapa"]) > .back-link{align-self:flex-start;}
+#content:has(> .back-link):has(> .explore-box .enter-map-btn[onclick^="explorarMapa"]) > .consumable-row{order:1;}
+#content:has(> .back-link):has(> .explore-box .enter-map-btn[onclick^="explorarMapa"]) > .monster-list{order:2;}
+
+@media (max-width:700px){
+  /* ---------- Navegação inferior fixa: 5 abas sempre visíveis ---------- */
+  #tabs,.combat-active #tabs{
+    position:fixed;left:0;right:0;top:auto;bottom:0;z-index:40;
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;overflow:visible;
+    border-bottom:0;border-top:1px solid var(--line);
+    background:rgba(17,12,18,.97);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);
+  }
+  .tab-btn{
+    position:relative;min-width:0;min-height:var(--nav-h);padding:6px 2px;
+    font-size:10.5px;letter-spacing:.02em;line-height:1.15;
+    border-bottom:0;border-top:2px solid transparent;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .tab-btn.active{border-top-color:var(--blood);background:rgba(143,36,54,.14);}
+  .tab-badge{position:absolute;top:5px;right:3px;margin-left:0;min-width:15px;height:15px;font-size:10.5px;}
+  #content{padding-bottom:calc(var(--nav-h) + max(20px, env(safe-area-inset-bottom,0px)) + 12px);}
+  .combat-active #content{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 6px);}
+  .toast{bottom:calc(var(--nav-h) + max(12px, env(safe-area-inset-bottom,0px)) + 8px)!important;}
+
+  /* ---------- Barra de evento: quebra em linhas em vez de cortar ---------- */
+  #event-bar{flex-wrap:wrap;overflow-x:visible;row-gap:2px;column-gap:10px;}
+  .event-chip{white-space:normal;}
+
+  /* ---------- Combate: Atacar com mais peso que Fugir ---------- */
+  .battle-actions:has(> .action-btn:nth-child(2):last-child){grid-template-columns:minmax(0,2fr) minmax(0,1fr);}
+
+  /* ---------- Inventário: ações abaixo do texto em telas estreitas ---------- */
+  .inv-item-row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:8px 12px;}
+  .inv-item-main{min-width:0;}
+  .inv-actions{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .inv-actions .small-btn{min-height:44px;}
+
+  /* ---------- Status: duas colunas de atributos em qualquer celular ---------- */
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .stat-box{padding:10px 8px;}
+
+  /* ---------- Atributos: alvos de toque de 44 px ---------- */
+  .alloc-row .small-btn{min-width:44px;min-height:44px;padding:6px 0;font-size:16px;}
+}
+@media (min-width:701px){
+  /* Desktop: controles alinhados ao eixo da arena (antes: arena centralizada e botões à esquerda). */
+  .combat-controls,.combat-secondary{max-width:640px;margin-left:auto;margin-right:auto;}
+}
+@media (max-width:360px){
+  /* 320 px: cinco colunas de 64 px; "Inventário" cabe sem reticências. */
+  .tab-btn{font-size:10px;letter-spacing:0;padding:6px 0;}
 }
