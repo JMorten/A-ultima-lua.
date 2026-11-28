@@ -3002,7 +3002,7 @@ function renderBatalhaTab(){
     else if(onCooldown) statusText = `Recarregando · ${cooldown} turno${cooldown>1?'s':''}`;
     return `
       <button class="skill-btn" ${disabled?'disabled':''} onclick="usarSkill('${s.id}')">
-        <span>${s.icon} ${s.name} <small>(${shownMpCost} MP)</small></span>
+        <span><svg aria-hidden="true" class="combat-glyph"><use href="assets/icons/combat.svg#${s.id}"></use></svg> ${s.name} <small>(${shownMpCost} MP)</small></span>
         <small class="skill-detail ${disabled?'skill-state':''}">${statusText}</small>
       </button>`;
   }).join('');
@@ -3046,7 +3046,7 @@ function renderBatalhaTab(){
         <div class="arena-global-effects" aria-hidden="true"></div>
       </div>
       <div class="arena-hud-grid">
-        <div class="combatant-ui combatant-player">
+        <div class="combatant-ui combatant-player"><img class="dock-portrait" alt="" src="assets/images/classes/${player.classKey}.jpg">
           <div class="combatant-heading"><h4>${player.name} (Nv.${player.level})</h4></div>
           <div class="combatant-hud">
           <div class="mini-bar"><div class="mini-bar-fill player" id="arena-hp-player" style="width:${pPct}%"></div></div>
@@ -3077,12 +3077,12 @@ function renderBatalhaTab(){
     <div class="skills-row">${skills}</div>
     ${(()=>{
       const owned = [
-        ['hp','🧪 Menor +50'],['hp_medium','🧪 Rubra +120'],['hp_major','🧪 Ancestral +250'],
-        ['mp','💧 Mana P +30'],['mp_medium','💧 Mana M +70'],['mp_major','💧 Mana G +150']
+        ['hp','Menor +50 HP','hp_small'],['hp_medium','Rubra +120 HP','hp_medium'],['hp_major','Ancestral +250 HP','hp_large'],
+        ['mp','Mana P +30 MP','mp_small'],['mp_medium','Mana M +70 MP','mp_medium'],['mp_major','Mana G +150 MP','mp_large']
       ].filter(([key]) => (player.consumables[key]||0) > 0);
-      return owned.length ? `<div class="consumable-row">${owned.map(([key,label])=>`<button class="consumable-btn" onclick="usarConsumivelBatalha('${key}')">${label} (${player.consumables[key]||0})</button>`).join('')}</div>` : '';
+      return owned.length ? `<div class="consumable-row">${owned.map(([key,label,icon])=>`<button class="consumable-btn" onclick="usarConsumivelBatalha('${key}')"><img class="combat-flask" src="assets/images/consumables/icons/${icon}.webp" alt=""> ${label} (${player.consumables[key]||0})</button>`).join('')}</div>` : '';
     })()}
-    </div><details class="combat-secondary"><summary>Histórico do combate</summary><div class="battle-log" id="battle-log">${battleLog.slice().reverse().map(l=>`<p>${l}</p>`).join('')}</div></details>
+    </div><div class="combat-last-event">${battleLog.slice(-1).join('')}</div><details class="combat-secondary"><summary>Histórico do combate</summary><div class="battle-log" id="battle-log">${battleLog.slice().reverse().map(l=>`<p>${l}</p>`).join('')}</div></details>
   `;
 }
 

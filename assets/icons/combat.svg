@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg"><symbol id="attack" viewBox="0 0 24 24"><path d="M4 20 17 7l3-4-1 6L7 21M4 14l6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="bola_fogo" viewBox="0 0 24 24"><path d="M13 2c2 6 7 7 7 13a8 8 0 0 1-16 0c0-4 3-6 5-8l1 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="toque_sombrio" viewBox="0 0 24 24"><path d="M17 3a9 9 0 1 0 4 14A10 10 0 0 1 17 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="explosao_arcana" viewBox="0 0 24 24"><path d="m12 2 2 7 7-3-5 6 6 4-8-1-2 7-2-7-8 1 6-4-5-6 7 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="tiro_certeiro" viewBox="0 0 24 24"><path d="M3 21 19 5m-6 0 7-1-1 7M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="foco_predador" viewBox="0 0 24 24"><path d="M2 12q10-14 20 0-10 14-20 0zm7 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="chuva_flechas" viewBox="0 0 24 24"><path d="M3 16 14 5m-5 0h5v5m-5 11L20 10m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="investida" viewBox="0 0 24 24"><path d="M2 8h8M2 13h5m-2 8L19 7l2-4-5 2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="grito_de_guerra" viewBox="0 0 24 24"><path d="M3 15q8 1 15-11l3 9q-8-2-16 5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="golpe_devastador" viewBox="0 0 24 24"><path d="M4 21 17 5m-5 0q7 2 9 8l-6 2q1-5-5-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="golpe_da_fe" viewBox="0 0 24 24"><path d="M12 2v19m-6-13h12m-9 9h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="postura_defensiva" viewBox="0 0 24 24"><path d="M12 2 21 6v6q-1 7-9 10-8-3-9-10V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="julgamento_sagrado" viewBox="0 0 24 24"><path d="m15 2-11 12h7l-2 8 12-14h-8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>

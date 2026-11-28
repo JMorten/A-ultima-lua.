@@ -946,3 +946,69 @@
   /* 320 px: cinco colunas de 64 px; "Inventário" cabe sem reticências. */
   .tab-btn{font-size:10px;letter-spacing:0;padding:6px 0;}
 }
+
+/* M68 · combate híbrido */
+.combat-active {
+  --combat-panel:#202932;
+  --combat-ink:#e6d9b9;
+  --combat-gold:#b39a65;
+  --combat-moon:#7299b8;
+}
+.combat-active .arena-stage {
+  outline:1px solid var(--combat-gold);
+  outline-offset:-1px;
+  box-shadow:inset 0 -10px 20px #10141966;
+}
+.combat-active .arena-hud-grid {
+  background:linear-gradient(110deg,#202932,#101419);
+  border-bottom:1px solid var(--combat-gold);
+  padding:4px 8px;
+}
+.combat-active .combatant-heading h4 { color:var(--combat-ink); }
+.combat-active .hp-num { color:#f3e9d2; font-variant-numeric:tabular-nums; }
+.combat-active .combat-controls { width:100%; box-sizing:border-box; }
+.combat-active .combat-glyph { width:19px; height:19px; vertical-align:middle; color:var(--combat-gold); }
+.combat-active .battle-actions [onclick="playerAttack()"] {
+  color:#f3e9d2; background:linear-gradient(160deg,#872d36,#511b25);
+  border:1px solid var(--combat-gold); font-weight:700;
+}
+.combat-active .combat-controls button:disabled { color:#d1c6b3; background:#29282b; opacity:1; }
+.combat-active .skill-btn,.combat-active .consumable-btn {
+  background:var(--combat-panel); border:1px solid #726650; color:var(--combat-ink);
+  min-width:0; overflow-wrap:anywhere;
+}
+.combat-active .combat-flask {width:24px;height:24px;object-fit:contain;vertical-align:middle;}
+.combat-active .skill-btn small { color:#ddd6c5; }
+.combat-active .combat-controls :focus-visible {outline:2px solid #add6f1;outline-offset:-3px;}
+.combat-active .combat-secondary summary {color:var(--combat-gold);}
+@media(max-width:700px){
+  .combat-active #content {overflow-y:auto;}
+  .combat-active .skill-detail:not(.skill-state){display:block;}
+  .combat-active .combat-controls {flex:1 0 auto;overflow:visible;}
+  .combat-active .combat-secondary {max-height:none;overflow:visible;}
+}
+.combat-active .arena-battlefield {display:grid;grid-template-columns:minmax(0,1fr);background:#101419;border:1px solid #766546;}
+.combat-active .arena-hud-grid {display:contents;}
+.combat-active .combatant-enemy {grid-row:1;text-align:center;}
+.combat-active .arena-stage {grid-row:2;}
+.combat-active .combatant-player {grid-row:3;position:relative;padding-left:50px;}
+.combat-active .dock-portrait {position:absolute;left:5px;top:50%;transform:translateY(-50%);width:36px;height:36px;object-fit:cover;border:1px solid var(--combat-gold);border-radius:50%;}
+.combat-active .combatant-ui {background:linear-gradient(110deg,#202932,#101419);border-block:1px solid #746447;}
+.combat-active .combat-last-event {width:min(100%,640px);margin:4px auto;color:var(--combat-ink);border-left:2px solid var(--combat-gold);padding:4px 8px;box-sizing:border-box;}
+.combat-active .battle-actions button:disabled {background:#3a1a22;color:#e1d4c4;}
+@media(max-width:700px){
+  .combat-active .combatant-ui {padding-block:2px;}
+  .combat-active .skills-row {grid-template-columns:repeat(3,minmax(0,1fr));}
+  .combat-active .skills-row button {padding:4px;display:block;}
+}
+@media(max-width:700px) {
+  .combat-active .combat-controls {flex:1 1 auto; min-height:88px; overflow-y:auto; overscroll-behavior:auto;}
+  .combat-active .combat-last-event {flex:none; line-height:1.2;}
+  .combat-active .combat-secondary {max-height:25dvh; overflow:auto;}
+}
+.combat-active [onclick="playerAttack()"]::before {
+  content:""; display:inline-block; width:1.1em; height:1.1em;
+  vertical-align:-.16em; margin-right:.4em; background:currentColor;
+  mask:url("../assets/icons/attack.svg") center/contain no-repeat;
+  -webkit-mask:url("../assets/icons/attack.svg") center/contain no-repeat;
+}
