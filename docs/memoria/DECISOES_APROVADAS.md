@@ -286,3 +286,7 @@ Este índice é navegação; não altera o texto nem o estado original dos regis
 ## OFI-M68-IPHONE — 2026-11-28
 
 **Aprovado pelo proprietário.** O playtest físico da M68 aprovou os sete critérios. Fonte: abertura da Missão 69. A aprovação encerra a pendência física descrita no HANDOFF M68 e estabelece aff32b21e4b8363714067eed48593d3a9f459ca2 como referência de combate para a M69.
+
+## OFI-M69-IPHONE — 2026-11-29
+
+Estado aprovado pelo proprietário. Os oito critérios da M69 foram aprovados após playtest físico no iPhone. Fonte: abertura da Missão 70. Base 90e62a94842c7bed5c73f4ac8305a51265b259d2. A decisão encerra a pendência física da M69 e não representa uma nova sessão física da M70.

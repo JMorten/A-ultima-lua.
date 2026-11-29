@@ -1,8 +1,9 @@
+const { isApplicationRequest } = require('./http-origin.cjs');
 
 const {test,expect}=require('playwright/test');
 const path=require('node:path');
 async function fresh(page){
- const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.url().startsWith('http://127.0.0.1:4179/')&&r.status()>=400)errors.push(r.status()+' '+r.url());});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(isApplicationRequest(r.url(), test.info().project.use.baseURL)&&r.status()>=400)errors.push(r.status()+' '+r.url());});
  await page.route('https://fonts.googleapis.com/**',r=>r.fulfill({status:200,contentType:'text/css',body:''}));
  await page.goto('/');await page.getByRole('button',{name:'Escolher Mago',exact:true}).click();
  return errors;

@@ -1,0 +1,17 @@
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const {spawnSync}=require('node:child_process');
+const root=path.resolve(__dirname,'../..');
+const engine=process.argv[2],port=engine==='webkit'?4206:4205;
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'m70-'+engine+'-'));
+for(const name of ['index.html','src','styles','assets','_qa'])fs.cpSync(path.join(root,name),path.join(temp,name),{recursive:true});
+process.env.AUL_QA_DIST=require(path.join(temp,'_qa/build.cjs')).build(temp);
+process.env.AUL_PW_ARTIFACTS=path.join(__dirname,process.env.M70_RUN || (engine+'-capturas'));
+fs.mkdirSync(process.env.AUL_PW_ARTIFACTS,{recursive:true});
+const server=path.join(temp,'server.cjs');
+fs.writeFileSync(server,fs.readFileSync(path.join(root,'tests/browser/server.cjs'),'utf8').replaceAll('4179',String(port)));
+const config=path.join(temp,'playwright.config.cjs');
+const baseline=require(path.join(root,'tests/browser/playwright.config.cjs'));
+const project=baseline.projects.find(p=>p.name===engine);
+const conf={...baseline,testDir:root,testMatch:[...baseline.testMatch,'**/Missao_69/swamp-v3.spec.cjs'],projects:[project],use:{...baseline.use,baseURL:'http://127.0.0.1:'+port},webServer:{...baseline.webServer,command:JSON.stringify(process.execPath)+' '+JSON.stringify(server),url:'http://127.0.0.1:'+port+'/health'}};
+fs.writeFileSync(config,'module.exports='+JSON.stringify(conf));
+process.exitCode=spawnSync(process.execPath,[path.join(path.dirname(require.resolve('playwright/package.json')),'cli.js'),'test','--config',config,...(process.argv.length>3?process.argv.slice(3):['--workers=1'])],{cwd:root,stdio:'inherit'}).status;

@@ -143,19 +143,18 @@ test('Lobisomem Feroz V2: ator, superfície e reações feralwolf em 390px', asy
   expect(mounted.glowMounted).toBe(true);
   expect(mounted.flashMounted).toBe(true);
 
-  // Golpe normal: dano não_critical → data-reaction="damage", sem fila de recuo.
+  // O primeiro golpe deve exercitar dano normal; controlar RNG apenas no teste.
+  await page.evaluate(() => {
+    window.__origRandom = Math.random;
+    Math.random = () => 0.99;
+  });
   await page.getByRole('button', {name:'Atacar', exact:true}).click();
   const damageReaction = await page.waitForFunction(() => document.querySelector('#portrait-enemy')?.dataset.reaction || null, null, {timeout:1500}).catch(() => null);
   expect(damageReaction?.jsonValue ? await damageReaction.jsonValue() : damageReaction).toBe('damage');
 
   // Crítico garantido: força chance crítica determinística em 100%.
-  await page.waitForTimeout(900);
-  await page.evaluate(() => {
-    ui.locked = false;
-    // CRIT_BASE_CHANCE é const, mas o sorteio usa Math.random; intercepta para crítico garantido.
-    window.__origRandom = Math.random;
-    Math.random = () => 0.001;
-  });
+  await expect(page.getByRole('button', {name:'Atacar', exact:true})).toBeEnabled();
+  await page.evaluate(() => { Math.random = () => 0.001; });
   await page.getByRole('button', {name:'Atacar', exact:true}).click();
   const criticalReaction = await page.waitForFunction(() => document.querySelector('#portrait-enemy')?.dataset.reaction || null, null, {timeout:1500}).catch(() => null);
   expect(criticalReaction?.jsonValue ? await criticalReaction.jsonValue() : criticalReaction).toBe('critical');

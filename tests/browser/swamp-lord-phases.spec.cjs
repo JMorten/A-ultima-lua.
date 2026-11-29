@@ -1,3 +1,4 @@
+const { isApplicationRequest } = require('./http-origin.cjs');
 const { test, expect } = require('playwright/test');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -30,7 +31,7 @@ test('Senhor do Pântano: fases, habilidades, vitória e persistência pela inte
   const failedAssets = [];
   page.on('pageerror', error => errors.push(error.message));
   page.on('response', response => {
-    if (response.status() >= 400 && response.url().startsWith('http://127.0.0.1:4179/')) {
+    if (response.status() >= 400 && isApplicationRequest(response.url(), test.info().project.use.baseURL)) {
       failedAssets.push(`${response.status()} ${response.url()}`);
     }
   });

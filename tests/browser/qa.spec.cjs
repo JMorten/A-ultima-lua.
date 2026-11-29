@@ -1,13 +1,14 @@
+const { isApplicationRequest } = require('./http-origin.cjs');
 const { test, expect } = require('playwright/test');
 
 async function openQa(page, errors) {
   page.on('pageerror', error => errors.push(`pageerror: ${error.message}`));
   page.on('console', message => { if (message.type() === 'error') errors.push(`console: ${message.text()}`); });
   page.on('requestfailed', request => {
-    if (new URL(request.url()).origin === 'http://127.0.0.1:4179') errors.push(`requestfailed: ${request.url()} ${request.failure()?.errorText || ''}`);
+    if (isApplicationRequest(request.url(), test.info().project.use.baseURL)) errors.push(`requestfailed: ${request.url()} ${request.failure()?.errorText || ''}`);
   });
   page.on('response', response => {
-    if (new URL(response.url()).origin === 'http://127.0.0.1:4179' && response.status() >= 400) errors.push(`http ${response.status()}: ${response.url()}`);
+    if (isApplicationRequest(response.url(), test.info().project.use.baseURL) && response.status() >= 400) errors.push(`http ${response.status()}: ${response.url()}`);
   });
   await page.route('https://fonts.googleapis.com/**', route => route.fulfill({ status: 200, contentType: 'text/css', body: '' }));
   await page.goto('/');

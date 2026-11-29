@@ -52,3 +52,7 @@ A `main` está em `01b23697a876c7bbe0395e7dee4e65e364b1b72f`. A branch `integrat
 ## Missão 69
 
 Auditar as cinco áreas no preview da candidata e avaliar no Safari físico o foco e os alvos dos equipamentos, a leitura dos territórios, os estados de compra e a confirmação de resultados. [HANDOFF](../../QA/Missao_69/HANDOFF.md).
+
+## Missão 70
+
+Conferir os quatro gates finais de navegador e as evidências da M70. A publicação em QA está autorizada somente depois desses gates. Auditar o preview e o relatório consolidado antes de decidir qualquer promoção à produção. [HANDOFF M70](../../QA/Missao_70/HANDOFF.md).

@@ -45,3 +45,5 @@
 - Aprovação automática em Chromium não substitui playtest físico no Safari/iPhone.
 
 - 2026-11-28 — Aprovação física da M68 registrada na abertura da M69. Implementação visual isolada nas telas de navegação, equipamentos, status, exploração, eventos, resultados, seleção e comércio. [Registro da missão](../../QA/Missao_69/HANDOFF.md).
+
+- 2026-11-29 — M69 aprovada no iPhone físico pelo proprietário. M70 iniciou auditoria e estabilização da infraestrutura QA a partir de 90e62a9. As falhas históricas da M69 e uma nova falha de RNG no teste do Lobisomem Feroz foram preservadas. [Relatório M70](../../QA/Missao_70/RELATORIO.md).

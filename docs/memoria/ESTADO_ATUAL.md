@@ -72,3 +72,7 @@ Chromium e WebKit haviam sido aprovados imediatamente antes do commit `9622f8e` 
 ## 2026-11-28 — M68 e M69
 
 O proprietário aprovou os sete critérios da M68 após jogar no Safari de um iPhone físico. A base aprovada é `aff32b21e4b8363714067eed48593d3a9f459ca2`. A M69 aplica o manual às interfaces externas ao combate. A validação física da M69 está pendente. Consulte o [HANDOFF M69](../../QA/Missao_69/HANDOFF.md).
+
+## Missão 70 — auditoria técnica
+
+A M69 recebeu aprovação física dos oito critérios pelo proprietário. A M70 parte de 90e62a94842c7bed5c73f4ac8305a51265b259d2 na branch isolada feature/estabilizacao-m70. Corrige observabilidade HTTP de testes em portas alternativas e o sorteio não controlado do teste de dano normal do Lobisomem Feroz. O estado verificável de execução e publicação está no [HANDOFF M70](../../QA/Missao_70/HANDOFF.md).
