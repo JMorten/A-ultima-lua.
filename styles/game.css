@@ -1012,3 +1012,75 @@
   mask:url("../assets/icons/attack.svg") center/contain no-repeat;
   -webkit-mask:url("../assets/icons/attack.svg") center/contain no-repeat;
 }
+/* M69 · Superfícies do manual V1 para navegação, comércio e fichas. */
+#game-screen:not(.combat-active) #content, #title-screen, #notif-layer .interactive-card {
+  --vellum: #e6d9b9;
+  --brass: #b39a65;
+  --engraving: #70624a;
+  --slate: #202932;
+  --iron: #101419;
+  --panel-finish: linear-gradient(145deg, var(--slate), var(--iron) 80%);
+}
+#game-screen:not(.combat-active) #content h2, #title-screen h1 {
+  color: var(--vellum);
+  text-wrap: balance;
+}
+#game-screen:not(.combat-active) #content :is(.paperdoll, .shop-card, .status-card, .map-card, .explore-box),
+#title-screen .class-card, #notif-layer .interactive-card {
+  background: var(--panel-finish);
+}
+#game-screen:not(.combat-active) :is(.paperdoll, .shop-card, .status-card, .map-card, .explore-box),
+#title-screen .class-card, #notif-layer .interactive-card {
+  border: 1px solid var(--engraving);
+  border-radius: 5px;
+  box-shadow: inset 0 1px #ead39a22, 0 4px 14px #0004;
+}
+#content .paperdoll {
+  background: radial-gradient(ellipse at center, #34434e, #101419 76%);
+}
+#content .pd-slot {
+  color: var(--vellum);
+  cursor: pointer;
+  padding: 0;
+  min-width: 44px;
+  min-height: 44px;
+}
+#content .pd-slot.selected { outline: 2px solid var(--brass); outline-offset: 1px; }
+#content .equip-detail { border-inline-start: 3px solid var(--brass); }
+#content .status-top { padding-bottom: .75rem; border-bottom: 1px solid var(--engraving); }
+#content .stat-box .val { color: var(--vellum); font-variant-numeric: tabular-nums; }
+#content .skill-line.locked { opacity: 1; border-inline-start: 2px dashed var(--engraving); }
+#content .sicon svg { display: block; width: 24px; height: 24px; color: var(--brass); }
+#content .map-card { overflow: hidden; }
+#content .territory-print {
+  display: block;
+  width: 100%;
+  height: clamp(5rem, 12vw, 9rem);
+  object-fit: cover;
+  border-bottom: 1px solid var(--engraving);
+  margin-bottom: .8rem;
+}
+#content .map-card.locked { opacity: 1; filter: none; }
+#content .map-card.locked .territory-print { filter: saturate(.38); }
+#content .shop-card { display: flex; flex-direction: column; align-items: flex-start; }
+#content .shop-card .buy-btn { margin-top: auto; width: 100%; }
+#content .shop-card .buy-btn:disabled { opacity: 1; color: #c1b9a8; background: #212429; border-style: dashed; }
+#notif-layer .interactive-card { max-height: 82vh; max-height: 82dvh; overflow: auto; }
+#notif-layer .interactive-card .n-title { color: var(--vellum); }
+#title-screen .class-card { display: flex; flex-direction: column; }
+#title-screen .class-card::before { opacity: 1; background: linear-gradient(90deg, transparent, var(--brass), transparent); }
+#title-screen .class-tag { color: #d6bd8a; }
+#title-screen .pick-btn, #title-screen .continue-btn {
+  margin-top: auto;
+  background: #872d36;
+  color: #f3e9d2;
+  border-color: var(--brass);
+}
+#game-screen:not(.combat-active) #content button, #title-screen button, #notif-layer .interactive-card button {
+  min-height: 44px;
+}
+#game-screen:not(.combat-active) #content button:focus-visible,
+#title-screen button:focus-visible, #notif-layer .interactive-card button:focus-visible {
+  outline: 2px solid #f1d99c;
+  outline-offset: 2px;
+}

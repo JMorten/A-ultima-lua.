@@ -43,3 +43,5 @@
 - Um relatório local prova o que ele mediu no snapshot indicado, não o estado de outra branch.
 - Um deploy QA não é produção.
 - Aprovação automática em Chromium não substitui playtest físico no Safari/iPhone.
+
+- 2026-11-28 — Aprovação física da M68 registrada na abertura da M69. Implementação visual isolada nas telas de navegação, equipamentos, status, exploração, eventos, resultados, seleção e comércio. [Registro da missão](../../QA/Missao_69/HANDOFF.md).

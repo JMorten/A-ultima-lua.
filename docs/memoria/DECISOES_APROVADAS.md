@@ -282,3 +282,7 @@ Este índice é navegação; não altera o texto nem o estado original dos regis
 - `DEC-2026-10-27-FLO-019` - `aprovado`; arte, ator e barra próprios do Lobo da Matilha, sem nome sobre a arte, com QA isolado e invocação real verificada em 320/375/390; Safari validado; produção promovida em `30df194c`.
 - `DEC-2026-10-27-FLO-020` - `aprovado`; arte, retrato natural e reações de impacto (shake + flash) do Alfa da Matilha, com QA isolado e enquadramento real verificado em 320/375/390; Safari validado; produção promovida em `30df194c`.
 - `DEC-2026-10-25-DOC-012` — `aprovado` em 2026-10-25; a aprovação cobre a reconciliação documental, não push ou deploy.
+
+## OFI-M68-IPHONE — 2026-11-28
+
+**Aprovado pelo proprietário.** O playtest físico da M68 aprovou os sete critérios. Fonte: abertura da Missão 69. A aprovação encerra a pendência física descrita no HANDOFF M68 e estabelece aff32b21e4b8363714067eed48593d3a9f459ca2 como referência de combate para a M69.

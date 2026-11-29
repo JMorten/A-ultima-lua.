@@ -2864,7 +2864,7 @@ function renderMapaTab(){
           else if(lacksPrevBoss) reqText = `Requer derrotar ${MAPS[i-1].boss.name}`;
           return `
             <div class="map-card ${locked?'locked':''}">
-              <div style="font-size:30px;margin-bottom:8px;">${m.theme}</div>
+              ${m.arenaBackground ? `<img class="territory-print" src="${m.arenaBackground}" alt="" loading="lazy">` : `<div aria-hidden="true" style="font-size:30px;margin-bottom:8px;">${m.theme}</div>`}
               <h3>${m.name}</h3>
               <div class="map-sub">${m.sub}</div>
               <div class="map-req">${reqText}</div>
@@ -3098,7 +3098,7 @@ function renderInventarioTab(){
     const item = player.equipment[slot];
     const meta = SLOT_META[slot];
     const selected = ui.selectedEquipSlot === slot;
-    return `<div class="pd-slot ${item?`rb-${item.rarity}`:'empty'} ${selected?'selected':''}" onclick="selectEquipSlot('${slot}')" title="${item?item.name:meta.label}">${item && itemArtFor(item) ? artImg(itemArtFor(item),'slot-art',item.name) : meta.icon}</div>`;
+    return `<button type="button" aria-pressed="${selected}" aria-label="${meta.label}${item ? `: ${item.name}` : `: vazio`}" class="pd-slot ${item?`rb-${item.rarity}`:'empty'} ${selected?'selected':''}" onclick="selectEquipSlot('${slot}')" title="${item?item.name:meta.label}">${item && itemArtFor(item) ? artImg(itemArtFor(item),'slot-art',item.name) : meta.icon}</button>`;
   };
 
   const paperdoll = `
@@ -3250,7 +3250,7 @@ function renderStatusTab(){
     const shownMpCost = getSkillMpCost(s);
     return `
       <div class="skill-line ${locked?'locked':''}">
-        <div class="sicon">${s.icon}</div>
+        <div class="sicon" aria-hidden="true"><svg><use href="assets/icons/combat.svg#${s.id}"></use></svg></div>
         <div style="flex:1;">
           <div class="sname">${s.name} <small style="color:var(--mana);">(${shownMpCost} MP)</small></div>
           <div class="sdesc">${locked ? `Desbloqueia no nível ${s.unlockLevel}` : s.desc}</div>

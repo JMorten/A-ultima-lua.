@@ -48,3 +48,7 @@ A `main` está em `01b23697a876c7bbe0395e7dee4e65e364b1b72f`. A branch `integrat
 - Alterações em Cloudflare, Wrangler ou produção.
 - Transferência automática de laboratórios, caches, builds antigos ou dados locais.
 - Remoção ou desregistro de qualquer worktree antigo.
+
+## Missão 69
+
+Auditar as cinco áreas no preview da candidata e avaliar no Safari físico o foco e os alvos dos equipamentos, a leitura dos territórios, os estados de compra e a confirmação de resultados. [HANDOFF](../../QA/Missao_69/HANDOFF.md).
