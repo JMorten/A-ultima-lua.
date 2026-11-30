@@ -1116,9 +1116,74 @@ function assignSalvageProfile(item){
 // recipe: {version, ingredients:[{materialId,quantity}], resultSlot, requirements,
 // fixedPropertiesByRarity, affixRules}. Conhecimento é uma lista de IDs no save.
 // Instâncias futuras: {origin:'craft',recipeId,recipeVersion,fixedProperties}.
-const RECIPE_DEFS={
-  anel_grande_mae_lua:{name:'Anel da Grande Mãe Lua',version:1,resultSlot:'accessory',craftable:false}
+/* M73 — Fabricação. Resultado determinístico (sem sorteio de raridade/afixo, sem pity):
+   valores = fórmula de drop com rolagem 1,0 em raridade 'raro' no nível de escala do Pântano.
+   Receitas base: aprendidas ao desbloquear a Forja. Anel da Grande Mãe Lua: por descoberta (RNG já aprovado).
+   Custos, atributos e raridade fixos são PROPOSTA M73 (exceto o custo-base do Anel, aprovado); rebalancear na M74. */
+const FORGE_CRAFT_SCALE=RARITY_MULT.raro*(1+1*0.45);
+function forgeStat(base,m=1){return Math.max(1,Math.round(base*FORGE_CRAFT_SCALE*m));}
+const FORGE_CLASS_GEAR={
+  mago:{main:'essencia_arcana',weapon:{name:'Varinha',art:'wand',stats:{magia:forgeStat(4)}},armor:{name:'Vestes Arcanas',stats:{magia:forgeStat(2.2/1),mp:forgeStat(7),def:forgeStat(1.1)}}},
+  arqueiro:{main:'sucata_ferro',weapon:{name:'Arco',art:'bow',stats:{atk:forgeStat(4)}},armor:{name:'Armadura',stats:{def:forgeStat(3),hp:forgeStat(8)}}},
+  guerreiro:{main:'sucata_ferro',weapon:{name:'Espada',art:'sword_warrior',stats:{atk:forgeStat(4,0.85),agi:forgeStat(4,0.4)}},armor:{name:'Armadura',stats:{def:forgeStat(3),hp:forgeStat(8)}}},
+  cavaleiro:{main:'sucata_ferro',weapon:{name:'Espada Sagrada',art:'sword_cavalier',stats:{atk:forgeStat(4)}},armor:{name:'Armadura',stats:{def:forgeStat(3),hp:forgeStat(8)}}}
 };
+const RECIPE_DEFS={
+  anel_grande_mae_lua:{name:'Anel da Grande Mãe Lua',version:1,resultSlot:'accessory',craftable:true,learn:'discovery',classReq:null,
+    ingredients:[{materialId:'lodo_viscoso',quantity:6},{materialId:'escamas_grande_mae',quantity:2},{materialId:'sucata_ferro',quantity:3},{materialId:'essencia_arcana',quantity:2}],
+    result:{name:'Anel da Grande Mãe Lua',art:'ring',stats:{atk:forgeStat(2),def:forgeStat(2),hp:forgeStat(4)}}}
+};
+for(const [cls,gear] of Object.entries(FORGE_CLASS_GEAR)){
+  RECIPE_DEFS['forja_arma_'+cls]={name:gear.weapon.name+' da Forja de Lucas',version:1,resultSlot:'weapon',craftable:true,learn:'base',classReq:cls,
+    ingredients:[{materialId:gear.main,quantity:5},{materialId:'lodo_viscoso',quantity:2}],result:gear.weapon};
+  RECIPE_DEFS['forja_armadura_'+cls]={name:gear.armor.name+' da Forja de Lucas',version:1,resultSlot:'armor',craftable:true,learn:'base',classReq:cls,
+    ingredients:[{materialId:gear.main,quantity:6},{materialId:'lodo_viscoso',quantity:3}],result:gear.armor};
+}
+function forgeRecipeKnown(id){
+  const r=RECIPE_DEFS[id];
+  return !!r && (r.learn==='base' || (player.knownRecipes||[]).includes(id));
+}
+function craftQuote(id){
+  if(!forgeAvailable() || typeof id!=='string' || !Object.prototype.hasOwnProperty.call(RECIPE_DEFS,id))return null;
+  const r=RECIPE_DEFS[id];
+  if(!r.craftable || !forgeRecipeKnown(id) || (r.classReq && r.classReq!==player.classKey))return null;
+  const mats=player.materials||{};
+  if(r.ingredients.some(i=>!Object.prototype.hasOwnProperty.call(MATERIAL_DEFS,i.materialId)||!Number.isSafeInteger(i.quantity)||i.quantity<=0))return null;
+  const missing=r.ingredients.filter(i=>!(Number.isSafeInteger(mats[i.materialId]) && mats[i.materialId]>=i.quantity)).map(i=>({materialId:i.materialId,missing:i.quantity-(mats[i.materialId]||0)}));
+  const slot=r.resultSlot, cls=r.classReq;
+  const item={slot,rarity:'raro',classReq:cls,atk:0,def:0,hp:0,mp:0,magia:0,agi:0,twoHanded:false,
+    levelReq:MAPS[1].unlockLevel,statReq:buildStatReq(cls,'raro',1),name:r.result.name,affixes:[],
+    value:Math.round(9*RARITY_MULT.raro*1.5),origin:'craft',recipeId:id,recipeVersion:r.version,
+    fixedProperties:{rarity:'raro',stats:{...r.result.stats}}};
+  Object.assign(item,r.result.stats);
+  if(r.result.art)item.artKey=r.result.art;
+  return {recipeId:id,version:r.version,ingredients:r.ingredients.map(i=>({...i})),missing,item:JSON.stringify(item)};
+}
+function previewCraft(id){
+  if(!forgeAvailable())return;
+  ui.salvageConfirmation=null;
+  ui.craftConfirmation=craftQuote(id);render();
+}
+function cancelCraft(){ui.craftConfirmation=null;render();}
+function confirmCraft(){
+  if(!forgeAvailable() || !ui.craftConfirmation)return false;
+  const preview=ui.craftConfirmation;
+  ui.craftConfirmation=null; // consome a requisição antes de qualquer escrita (toque duplo/reload)
+  const current=craftQuote(preview.recipeId);
+  if(!current || current.missing.length || JSON.stringify(current)!==JSON.stringify(preview)){showToast('Materiais ou receita mudaram. Confira novamente.');render();return false;}
+  const next=JSON.parse(JSON.stringify(player));
+  normalizeForgeEconomy(next);
+  for(const i of current.ingredients)next.materials[i.materialId]-=i.quantity;
+  const seq=ui.itemSeq;
+  const item=JSON.parse(current.item);
+  item.uid='it'+(ui.itemSeq++);
+  assignSalvageProfile(item);
+  next.inventory.push(item);
+  const saved=commitForgeTransaction(next);
+  if(!saved)ui.itemSeq=seq; // falha preserva materiais e não consome uid
+  else showToast(item.name+' fabricado.');
+  render();return saved;
+}
 const SWAMP_SLUDGE_CHANCE=0.35;
 const GREAT_MOTHER_RECIPE_CHANCES=[0.20,0.30,0.45,0.65,1];
 function grantSwampForgeRewards(m){
@@ -1170,7 +1235,7 @@ function salvageQuote(uid){
 }
 function previewSalvage(uid){
   if(!forgeAvailable())return;
-  ui.salvageConfirmation=salvageQuote(uid);render();
+  ui.craftConfirmation=null;ui.salvageConfirmation=salvageQuote(uid);render();
 }
 function cancelSalvage(){ui.salvageConfirmation=null;render();}
 function confirmSalvage(){
@@ -1198,8 +1263,22 @@ function renderForgeWorkshop(){
     return '<h3>DESMONTAR</h3><p>'+forgeText(item.name)+' · '+forgeText(item.rarity)+'</p><p>'+forgeText(itemDesc(item))+'</p><p>Rendimento garantido:</p>'+Object.entries(preview.yields).map(([id,n])=>'<p>'+forgeText(MATERIAL_DEFS[id].name)+' · '+n+'</p>').join('')+'<p><strong>ESTE EQUIPAMENTO SERÁ DESTRUÍDO PERMANENTEMENTE.</strong></p><button class="enter-map-btn" onclick="confirmSalvage()">DESMONTAR</button><button class="enter-map-btn" onclick="cancelSalvage()">CANCELAR</button>';
   }
   const eligible=player.inventory.filter(it=>salvageQuote(it.uid));
-  const recipes=(player.knownRecipes||[]).filter(id=>Object.prototype.hasOwnProperty.call(RECIPE_DEFS,id));
-  return '<h3>FABRICAR</h3><p>'+(recipes.length?recipes.map(id=>forgeText(RECIPE_DEFS[id].name)+' — Receita descoberta. Fabricação ainda indisponível.').join('<br>'):'Nenhuma receita conhecida.')+'</p><h3>DESMONTAR</h3>'+ (eligible.length?eligible.map(it=>'<button class="enter-map-btn" onclick="previewSalvage('+forgeText(JSON.stringify(it.uid))+')">'+forgeText(it.name)+' · '+forgeText(it.rarity)+'</button>').join(''):'<p>Nenhum equipamento elegível para desmontagem.</p>')+renderForgeMaterials();
+  const cc=ui.craftConfirmation;
+  if(cc){
+    const item=JSON.parse(cc.item);
+    return '<h3>FABRICAR</h3><p>'+forgeText(item.name)+' · '+forgeText(item.rarity)+'</p><p>'+forgeText(itemDesc(item))+'</p><p>'+forgeText(itemRequirementLabel(item))+'</p><p>Custo:</p>'+cc.ingredients.map(i=>'<p>'+forgeText(MATERIAL_DEFS[i.materialId].name)+' · '+i.quantity+'</p>').join('')+'<p><strong>OS MATERIAIS SERÃO CONSUMIDOS.</strong></p><button class="enter-map-btn" onclick="confirmCraft()">FABRICAR</button><button class="enter-map-btn" onclick="cancelCraft()">CANCELAR</button>';
+  }
+  const known=(player.knownRecipes||[]).filter(id=>Object.prototype.hasOwnProperty.call(RECIPE_DEFS,id));
+  const recipeIds=Object.keys(RECIPE_DEFS).filter(id=>forgeRecipeKnown(id) && (!RECIPE_DEFS[id].classReq || RECIPE_DEFS[id].classReq===player.classKey));
+  const mats=player.materials||{};
+  const recipeHtml=recipeIds.map(id=>{
+    const r=RECIPE_DEFS[id], q=craftQuote(id);
+    const cost=r.ingredients.map(i=>forgeText(MATERIAL_DEFS[i.materialId].name)+' '+(mats[i.materialId]||0)+'/'+i.quantity).join(' · ');
+    return '<div class="forge-recipe"><p><strong>'+forgeText(r.name)+'</strong></p><p>'+forgeText(itemDesc(JSON.parse(q?q.item:'{}')))+'</p><p>'+cost+'</p>'+
+      (q&&!q.missing.length?'<button class="enter-map-btn" onclick="previewCraft('+forgeText(JSON.stringify(id))+')">FABRICAR</button>':'<p>Materiais insuficientes.</p>')+'</div>';
+  }).join('');
+  const ringLine=known.includes('anel_grande_mae_lua')?'':'<p>Receita do Anel da Grande Mãe Lua: ainda não descoberta (Devorador do Charco).</p>';
+  return '<h3>FABRICAR</h3><p>'+(known.length?'Receitas descobertas: '+known.map(id=>forgeText(RECIPE_DEFS[id].name)).join(', '):'Nenhuma receita conhecida.')+'</p>'+ringLine+recipeHtml+'<h3>DESMONTAR</h3>'+ (eligible.length?eligible.map(it=>'<button class="enter-map-btn" onclick="previewSalvage('+forgeText(JSON.stringify(it.uid))+')">'+forgeText(it.name)+' · '+forgeText(it.rarity)+'</button>').join(''):'<p>Nenhum equipamento elegível para desmontagem.</p>')+renderForgeMaterials();
 }
 
 // Lucas: cena transitória separada da progressão permanente.
@@ -1241,7 +1320,7 @@ function lucasSceneAction(action){
   if(scene==='unlock' && action==='finish'){
     state.discovered=true;state.forgeUnlocked=true;state.waitExplorations=0;ui.lucasScene=null;render();return;
   }
-  if(scene==='workshop' && action==='finish'){ui.salvageConfirmation=null;ui.lucasScene=null;render();}
+  if(scene==='workshop' && action==='finish'){ui.salvageConfirmation=null;ui.craftConfirmation=null;ui.lucasScene=null;render();}
 }
 function renderLucasScene(){
   const scenes={

@@ -161,3 +161,13 @@ Anel da Grande Mãe Lua, slot accessory: custo-base planejado 6 Lodos Viscosos,
 não é obrigatório; futuramente poderá melhorar chances de raridade. Nenhuma
 fabricação, distribuição de raridade, propriedade, afixo, Veneno, Paralisia ou
 Bênção da Grande Mãe é implementada nesta etapa.
+
+## Fabricação (M73, sem novo schema)
+
+Mantém schema 5: itens fabricados são instâncias comuns com origin:"craft", recipeId,
+recipeVersion e fixedProperties; saves anteriores carregam sem alteração. RECIPE_DEFS agora
+tem 9 receitas (Anel + arma e armadura por classe). Fabricar usa a mesma transação atômica
+de desmontar (commitForgeTransaction): a confirmação é consumida antes de qualquer escrita,
+revalida receita/materiais/prévia e só publica em memória após gravar; falha de gravação
+preserva materiais, inventário e itemSeq. Custos e atributos são PROPOSTA M73 (ver
+QA/Missao_73/RELATORIO.md), exceto o custo-base do Anel, aprovado acima.

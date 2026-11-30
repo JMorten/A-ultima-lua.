@@ -1087,3 +1087,8 @@
   outline: 2px solid #f1d99c;
   outline-offset: 2px;
 }
+
+/* M73 — Forja: cartões de receita (mobile first, tokens do Design System V1) */
+.forge-recipe{border:1px solid var(--line);background:var(--bg-panel-alt);border-radius:10px;padding:10px 12px;margin:8px 0;}
+.forge-recipe p{margin:4px 0;}
+.forge-recipe .enter-map-btn{width:100%;min-height:44px;margin-top:6px;}

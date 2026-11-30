@@ -213,7 +213,7 @@ function continueSavedGame(){
   }
   player=candidate;
   Object.assign(ui,{tab:'mapa',mapIndex:null,monster:null,inBattle:false,locked:false,skillCooldowns:{},buffs:{},
-    salvageConfirmation:null,lucasScene:null,romarResult:null,selectedEquipSlot:null,itemSeq:checkpoint.itemSeq,gameStart:Date.now(),
+    salvageConfirmation:null,craftConfirmation:null,lucasScene:null,romarResult:null,selectedEquipSlot:null,itemSeq:checkpoint.itemSeq,gameStart:Date.now(),
     pendingAlloc:{forca:0,defesa:0,vitalidade:0,espirito:0,magia:0,agilidade:0}});
   pendingForestEvent=null;forestEventCooldown=checkpoint.world.forestEventCooldown;
   lastForestEventId=checkpoint.world.lastForestEventId;

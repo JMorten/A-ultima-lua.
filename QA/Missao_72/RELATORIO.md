@@ -29,3 +29,10 @@ node --test (Get-ChildItem tests -Filter '*.test.cjs' | Sort-Object Name | ForEa
 node tests/browser/run.cjs chromium
 node tests/browser/run.cjs webkit
 Depois: commit + push SOMENTE em feature/cripta-sangrenta-m72, aguardar preview Cloudflare QA, smoke HTTPS do conteúdo.
+
+## Atualização final (M73)
+- Último commit aprovado da M72: 5e5b4a3e5ccf528a7976aba0f1fe827768842d81 (refino de escala -20/-20/-15/-15/-10/-5%).
+- Aprovação visual: direção artística aprovada no playtest do proprietário; refino de escala validado em Chromium (96 cenários, 0 erros) e solicitado pelo proprietário.
+### Ressalvas de validação (separadas)
+- Resultado do GitHub Actions e preview Cloudflare não verificados pelo executor (proxy).
+- WebKit pinado e iPhone físico pendentes. Lorde Draven a 1 px do jogador em 390 px (caixas sem sobreposição).

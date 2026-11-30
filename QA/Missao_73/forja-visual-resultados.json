@@ -1,0 +1,642 @@
+[
+ {
+  "cls": "mago",
+  "w": 320,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 999,
+   "nbtn": 0,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":12,\"essencia_arcana\":4,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 999,
+   "nbtn": 0,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":12,\"essencia_arcana\":4,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 999,
+   "nbtn": 0,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":12,\"essencia_arcana\":4,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 999,
+   "nbtn": 0,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":12,\"essencia_arcana\":4,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "list": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 3,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "conf": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 0,
+   "badText": false
+  },
+  "after": {
+   "overflowX": 0,
+   "minBtnH": 44,
+   "nbtn": 2,
+   "text": true,
+   "recipes": 3,
+   "badText": false
+  },
+  "preview": true,
+  "result": {
+   "ok": true,
+   "inv": 1,
+   "mats": "{\"sucata_ferro\":7,\"essencia_arcana\":9,\"lodo_viscoso\":5,\"escamas_grande_mae\":2,\"fragmento_refinado\":1}"
+  },
+  "ring": {
+   "ok": false,
+   "rings": 0
+  },
+  "errors": [],
+  "failed": []
+ }
+]

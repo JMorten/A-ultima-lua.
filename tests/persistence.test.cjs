@@ -297,8 +297,8 @@ function salvageFixture(){
  e.run('SALVAGE_PROFILES.fixture={version:1,yieldsByRarity:{comum:{sucata_ferro:2,essencia_arcana:1}}};player.inventory.push({uid:"it700",slot:"bracelet",name:"Fixture legado",rarity:"comum",value:5,atk:1,salvageProfile:{id:"fixture",version:1}});requestCheckpoint();visitForge()');
  return e;
 }
-test('forge catalogs contain approved profiles and no craft recipes; materials and knowledge migrate idempotently',()=>{
- const e=fresh();assert.equal(e.run('Object.keys(SALVAGE_PROFILES).length'),3);assert.equal(e.run('Object.keys(RECIPE_DEFS).length'),1);
+test('forge catalogs contain approved profiles and the M73 recipes (ring + 8 base); materials and knowledge migrate idempotently',()=>{
+ const e=fresh();assert.equal(e.run('Object.keys(SALVAGE_PROFILES).length'),3);assert.equal(e.run("Object.keys(RECIPE_DEFS).length"),9);
  e.run('var old=readCheckpoint();old.schemaVersion=3;old.player.materials={sucata_ferro:7,essencia_arcana:2};old.player.knownRecipes=["future","future"];old.player.recipePity={future:4}');
  assert.equal(e.run('normalizeCheckpoint(old).schemaVersion'),5);
  assert.equal(e.run('normalizeCheckpoint(old).player.knownRecipes.length'),1);
@@ -467,7 +467,7 @@ test('sludge victory survives reload and repeated confirmation without duplicati
  assert.equal(resumed(r).run('player.materials.lodo_viscoso'),1);
  assert.equal(resumed(r).run('player.swampProgress.commonKills'),1);
 });
-test('blessing keeps recipe boundary at 20% and sludge at 35%; known recipe is visible without craft action',()=>{
+test('blessing keeps recipe boundary at 20% and sludge at 35%; known recipe is visible and craftable (M73)',()=>{
  for(const blessing of [false,true]){
   const e=fresh();e.run('isXpEventActive=()=>'+blessing+';Math.random=()=>.2;startBattle(1,MAPS[1].miniBoss,false);handleVictory(ui.monster)');
   assert.equal(e.run('player.knownRecipes.length'),0);assert.equal(e.run('player.materials.escamas_grande_mae'),1);
@@ -476,8 +476,8 @@ test('blessing keeps recipe boundary at 20% and sludge at 35%; known recipe is v
  }
  const e=fresh();e.run('player.knownRecipes=["anel_grande_mae_lua"]');
  const html=e.run('renderForgeWorkshop()');
- assert.ok(html.includes('Anel da Grande Mãe Lua — Receita descoberta. Fabricação ainda indisponível.'));
- assert.equal(e.run('RECIPE_DEFS.anel_grande_mae_lua.craftable'),false);
+ assert.ok(html.includes('Receitas descobertas: Anel da Grande Mãe Lua'));
+ assert.equal(e.run('RECIPE_DEFS.anel_grande_mae_lua.craftable'),true);
 });
 
 function lordBattle(){
@@ -1283,4 +1283,69 @@ test('reconciliation accepts supported legacy schemas and preserves pending vict
   assert.equal(r.run('player.coins'),coins);assert.equal(r.run('ATTRIBUTE_KEYS.reduce((n,k)=>n+player.allocated[k],player.statPoints)'),15);
   assert.equal(r.run('readCheckpoint().pendingVictory'),undefined);assert.ok(e.storage.get('a-ultima-lua.checkpoint.before-attribute-reconciliation-v1'));
  }
+});
+
+/* ===== M73 — Fabricação (Forja de Lucas) ===== */
+function craftFixture(cls='cavaleiro',mats={}){
+ const e=boot();e.run('chooseClass('+JSON.stringify(cls)+')');
+ e.run('player.defeatedBosses=[0];player.level=8;recomputeStats();player.swampProgress.commonKills=3;ui.mapIndex=1;requestCheckpoint()');
+ meetLucas(e);
+ e.run('player.materials='+JSON.stringify(mats)+';requestCheckpoint();visitForge()');
+ return e;
+}
+const MAIN={mago:'essencia_arcana',arqueiro:'sucata_ferro',guerreiro:'sucata_ferro',cavaleiro:'sucata_ferro'};
+test('M73: recipes list is class-scoped; ring only after discovery; nothing craftable outside the workshop',()=>{
+ for(const cls of ['mago','arqueiro','guerreiro','cavaleiro']){
+  const e=craftFixture(cls,{[MAIN[cls]]:20,lodo_viscoso:20,escamas_grande_mae:5,sucata_ferro:20,essencia_arcana:20});
+  assert.ok(e.run('craftQuote("forja_arma_'+cls+'")'));assert.ok(e.run('craftQuote("forja_armadura_'+cls+'")'));
+  for(const other of ['mago','arqueiro','guerreiro','cavaleiro'].filter(c=>c!==cls))assert.equal(e.run('craftQuote("forja_arma_'+other+'")'),null);
+  assert.equal(e.run('craftQuote("anel_grande_mae_lua")'),null);
+  e.run('player.knownRecipes=["anel_grande_mae_lua"]');assert.ok(e.run('craftQuote("anel_grande_mae_lua")'));
+  assert.equal(e.run('craftQuote("inexistente")'),null);assert.equal(e.run('craftQuote("__proto__")'),null);
+  e.run('ui.lucasScene=null');assert.equal(e.run('craftQuote("forja_arma_'+cls+'")'),null);
+ }
+});
+test('M73: crafting consumes exact cost once, creates a unique persisted equippable item per class',()=>{
+ for(const cls of ['mago','arqueiro','guerreiro','cavaleiro']){
+  const m=MAIN[cls],e=craftFixture(cls,{[m]:12,lodo_viscoso:5});
+  e.run('previewCraft("forja_arma_'+cls+'")');
+  assert.equal(e.run('confirmCraft()'),true);assert.equal(e.run('confirmCraft()'),false);
+  assert.equal(e.run('player.materials.'+m),7);assert.equal(e.run('player.materials.lodo_viscoso'),3);
+  assert.equal(e.run('player.inventory.length'),1);
+  const item=JSON.parse(e.run('JSON.stringify(player.inventory[0])'));
+  assert.equal(item.origin,'craft');assert.equal(item.recipeId,'forja_arma_'+cls);assert.equal(item.classReq,cls);assert.equal(item.slot,'weapon');assert.equal(item.rarity,'raro');
+  assert.ok(item.salvageProfile);assert.ok(/^it\d+$/.test(item.uid));
+  const saved=JSON.parse(e.storage.get('a-ultima-lua.checkpoint'));
+  assert.equal(saved.player.inventory.length,1);assert.equal(saved.player.materials[m],7);
+  e.run('player.atk=999;player.def=999;player.magia=999;player.agilidade=999;equipItem("'+item.uid+'")');
+  assert.equal(e.run('player.equipment.weapon&&player.equipment.weapon.uid'),item.uid);assert.equal(e.run('player.inventory.length'),0);
+ }
+});
+test('M73: ring uses the approved base cost 6 lodo / 2 escamas / 3 sucata / 2 essência and is not duplicated',()=>{
+ const e=craftFixture('mago',{lodo_viscoso:7,escamas_grande_mae:2,sucata_ferro:3,essencia_arcana:2});
+ e.run('player.knownRecipes=["anel_grande_mae_lua"];requestCheckpoint()');
+ assert.equal(JSON.stringify(e.run('RECIPE_DEFS.anel_grande_mae_lua.ingredients')),JSON.stringify([{materialId:'lodo_viscoso',quantity:6},{materialId:'escamas_grande_mae',quantity:2},{materialId:'sucata_ferro',quantity:3},{materialId:'essencia_arcana',quantity:2}]));
+ e.run('previewCraft("anel_grande_mae_lua")');assert.equal(e.run('confirmCraft()'),true);
+ assert.equal(e.run('JSON.stringify(player.materials)'),JSON.stringify({lodo_viscoso:1,escamas_grande_mae:0,sucata_ferro:0,essencia_arcana:0}));
+ assert.equal(e.run('player.inventory[0].slot'),'accessory');assert.equal(e.run('player.inventory[0].origin'),'craft');
+ e.run('previewCraft("anel_grande_mae_lua")');assert.equal(e.run('confirmCraft()'),false);assert.equal(e.run('player.inventory.length'),1);
+});
+test('M73: insufficient materials, stale preview and storage failure never consume resources or items',()=>{
+ const e=craftFixture('guerreiro',{sucata_ferro:4,lodo_viscoso:2});
+ e.run('previewCraft("forja_arma_guerreiro")');assert.equal(e.run('confirmCraft()'),false);
+ assert.equal(e.run('player.materials.sucata_ferro'),4);assert.equal(e.run('player.inventory.length'),0);
+ e.run('player.materials.sucata_ferro=5;previewCraft("forja_arma_guerreiro");player.materials.sucata_ferro=3');
+ assert.equal(e.run('confirmCraft()'),false);assert.equal(e.run('player.materials.sucata_ferro'),3);
+ e.run('player.materials.sucata_ferro=5;requestCheckpoint();previewCraft("forja_arma_guerreiro");var seq0=ui.itemSeq;var realSet=localStorage.setItem;localStorage.setItem=()=>{throw new Error("quota")}');
+ assert.equal(e.run('confirmCraft()'),false);
+ assert.equal(e.run('player.materials.sucata_ferro'),5);assert.equal(e.run('player.materials.lodo_viscoso'),2);assert.equal(e.run('player.inventory.length'),0);assert.equal(e.run('ui.itemSeq===seq0'),true);
+});
+test('M73: crafted gear is not a profit loop (salvage returns less than cost) and old saves load without crafted data',()=>{
+ const e=craftFixture('cavaleiro',{sucata_ferro:6,lodo_viscoso:3});
+ e.run('previewCraft("forja_armadura_cavaleiro")');assert.equal(e.run('confirmCraft()'),true);
+ const uid=e.run('player.inventory[0].uid');
+ e.run('previewSalvage("'+uid+'")');
+ const gain=e.run('Object.values(ui.salvageConfirmation.yields).reduce((a,b)=>a+b,0)');assert.ok(gain<9);
+ const old=JSON.parse(JSON.stringify(e.run('readCheckpoint()')));old.player.inventory=[];delete old.player.materials;
+ assert.doesNotThrow(()=>e.run('normalizeCheckpoint('+JSON.stringify(old)+')'));
 });
