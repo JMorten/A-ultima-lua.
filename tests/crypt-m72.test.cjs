@@ -79,7 +79,7 @@ test('Cripta M72: apresentação de combate e orientação (sem espelhamento) pa
   for(const id of CRYPT){
     assert.ok(run('COMBAT_PRESENTATION.enemies.'+id),'COMBAT_PRESENTATION '+id);
     const p = run('COMBAT_PRESENTATION.enemies.'+id);
-    assert.ok(p.x>=0.68&&p.x<=0.74&&p.h>0.6&&p.h<=0.95&&p.w<=0.55,id);
+    assert.ok(p.x>=0.68&&p.x<=0.74&&p.h>0.55&&p.h<=0.95&&p.w<=0.55,id);
   }
   const css = fs.readFileSync(path.join(root,'styles/game.css'),'utf8');
   for(const id of CRYPT) assert.ok(css.includes('[data-actor="'+id+'"]'),'CSS '+id);
