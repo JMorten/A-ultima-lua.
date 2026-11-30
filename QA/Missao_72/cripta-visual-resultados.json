@@ -1,0 +1,7106 @@
+[
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 8,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 19,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 12,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 15,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 320,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "player": {
+    "l": 20,
+    "t": 148,
+    "r": 151,
+    "b": 238,
+    "w": 131,
+    "h": 90
+   },
+   "img": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": -3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 23,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 18,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 14,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 9,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": -4,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 375,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "player": {
+    "l": 22,
+    "t": 167,
+    "r": 177,
+    "b": 306,
+    "w": 155,
+    "h": 139
+   },
+   "img": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 18,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 24,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 9,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 15,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": -4,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 390,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "player": {
+    "l": 22,
+    "t": 182,
+    "r": 184,
+    "b": 358,
+    "w": 162,
+    "h": 176
+   },
+   "img": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 4,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 696,
+    "t": -36,
+    "r": 951,
+    "b": 276,
+    "w": 255,
+    "h": 312
+   },
+   "player": {
+    "l": 383,
+    "t": -5,
+    "r": 664,
+    "b": 276,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 696,
+    "t": -36,
+    "r": 951,
+    "b": 276,
+    "w": 255,
+    "h": 312
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 32,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 705,
+    "t": -13,
+    "r": 941,
+    "b": 276,
+    "w": 236,
+    "h": 289
+   },
+   "player": {
+    "l": 383,
+    "t": -5,
+    "r": 664,
+    "b": 276,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 705,
+    "t": -13,
+    "r": 941,
+    "b": 276,
+    "w": 236,
+    "h": 289
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 41,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 680,
+    "t": -52,
+    "r": 954,
+    "b": 276,
+    "w": 274,
+    "h": 328
+   },
+   "player": {
+    "l": 383,
+    "t": -5,
+    "r": 664,
+    "b": 276,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 680,
+    "t": -52,
+    "r": 954,
+    "b": 276,
+    "w": 274,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 689,
+    "t": -52,
+    "r": 957,
+    "b": 276,
+    "w": 268,
+    "h": 328
+   },
+   "player": {
+    "l": 383,
+    "t": -5,
+    "r": 664,
+    "b": 276,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 689,
+    "t": -52,
+    "r": 957,
+    "b": 276,
+    "w": 268,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 670,
+    "t": -75,
+    "r": 964,
+    "b": 276,
+    "w": 293,
+    "h": 351
+   },
+   "player": {
+    "l": 383,
+    "t": -5,
+    "r": 664,
+    "b": 276,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 670,
+    "t": -75,
+    "r": 964,
+    "b": 276,
+    "w": 293,
+    "h": 351
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 6,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "mago",
+  "w": 1366,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -88,
+    "r": 1002,
+    "b": 302,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 657,
+    "t": -69,
+    "r": 976,
+    "b": 302,
+    "w": 319,
+    "h": 371
+   },
+   "player": {
+    "l": 383,
+    "t": 21,
+    "r": 664,
+    "b": 302,
+    "w": 281,
+    "h": 281
+   },
+   "img": {
+    "l": 657,
+    "t": -69,
+    "r": 976,
+    "b": 302,
+    "w": 319,
+    "h": 371
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": -7,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Bola de Fogo (8 MP",
+    "Toque Sombrio (10 ",
+    "Explosão Arcana (1",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 18,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 14,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 9,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 320,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 30,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 10,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 375,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 31,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 22,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 11,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 390,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 705,
+    "t": -13,
+    "r": 941,
+    "b": 276,
+    "w": 236,
+    "h": 289
+   },
+   "player": {
+    "l": 434,
+    "t": 34,
+    "r": 651,
+    "b": 276,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 705,
+    "t": -13,
+    "r": 941,
+    "b": 276,
+    "w": 236,
+    "h": 289
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 54,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 696,
+    "t": -36,
+    "r": 951,
+    "b": 276,
+    "w": 255,
+    "h": 312
+   },
+   "player": {
+    "l": 434,
+    "t": 34,
+    "r": 651,
+    "b": 276,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 696,
+    "t": -36,
+    "r": 951,
+    "b": 276,
+    "w": 255,
+    "h": 312
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 45,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 689,
+    "t": -52,
+    "r": 957,
+    "b": 276,
+    "w": 268,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": 34,
+    "r": 651,
+    "b": 276,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 689,
+    "t": -52,
+    "r": 957,
+    "b": 276,
+    "w": 268,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 38,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 680,
+    "t": -52,
+    "r": 954,
+    "b": 276,
+    "w": 274,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": 34,
+    "r": 651,
+    "b": 276,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 680,
+    "t": -52,
+    "r": 954,
+    "b": 276,
+    "w": 274,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 29,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -114,
+    "r": 1002,
+    "b": 276,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 670,
+    "t": -75,
+    "r": 964,
+    "b": 276,
+    "w": 293,
+    "h": 351
+   },
+   "player": {
+    "l": 434,
+    "t": 34,
+    "r": 651,
+    "b": 276,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 670,
+    "t": -75,
+    "r": 964,
+    "b": 276,
+    "w": 293,
+    "h": 351
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 19,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "arqueiro",
+  "w": 1366,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -88,
+    "r": 1002,
+    "b": 302,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 657,
+    "t": -69,
+    "r": 976,
+    "b": 302,
+    "w": 319,
+    "h": 371
+   },
+   "player": {
+    "l": 434,
+    "t": 60,
+    "r": 651,
+    "b": 302,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 657,
+    "t": -69,
+    "r": 976,
+    "b": 302,
+    "w": 319,
+    "h": 371
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 6,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Tiro Certeiro (6 M",
+    "Foco Predador (9 M",
+    "Chuva de Flechas (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 18,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 14,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 9,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 320,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 30,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 375,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 10,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 31,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 22,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 11,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 390,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 705,
+    "t": -81,
+    "r": 941,
+    "b": 208,
+    "w": 236,
+    "h": 289
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 705,
+    "t": -81,
+    "r": 941,
+    "b": 208,
+    "w": 236,
+    "h": 289
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 54,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 689,
+    "t": -120,
+    "r": 957,
+    "b": 208,
+    "w": 268,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 689,
+    "t": -120,
+    "r": 957,
+    "b": 208,
+    "w": 268,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 38,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 696,
+    "t": -104,
+    "r": 951,
+    "b": 208,
+    "w": 255,
+    "h": 312
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 696,
+    "t": -104,
+    "r": 951,
+    "b": 208,
+    "w": 255,
+    "h": 312
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 45,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 680,
+    "t": -120,
+    "r": 954,
+    "b": 208,
+    "w": 274,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 680,
+    "t": -120,
+    "r": 954,
+    "b": 208,
+    "w": 274,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 29,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 670,
+    "t": -143,
+    "r": 964,
+    "b": 208,
+    "w": 293,
+    "h": 351
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 670,
+    "t": -143,
+    "r": 964,
+    "b": 208,
+    "w": 293,
+    "h": 351
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 19,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 170,
+    "t": 146,
+    "r": 281,
+    "b": 238,
+    "w": 110,
+    "h": 92
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 166,
+    "t": 138,
+    "r": 285,
+    "b": 238,
+    "w": 119,
+    "h": 100
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "guerreiro",
+  "w": 1366,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -156,
+    "r": 1002,
+    "b": 234,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 657,
+    "t": -137,
+    "r": 976,
+    "b": 234,
+    "w": 319,
+    "h": 371
+   },
+   "player": {
+    "l": 434,
+    "t": -8,
+    "r": 651,
+    "b": 234,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 657,
+    "t": -137,
+    "r": 976,
+    "b": 234,
+    "w": 319,
+    "h": 371
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 6,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Investida (5 MP)\n ",
+    "Grito de Guerra (9",
+    "Golpe Devastador (",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 163,
+    "t": 133,
+    "r": 288,
+    "b": 238,
+    "w": 125,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 18,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 8
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 159,
+    "t": 133,
+    "r": 287,
+    "b": 238,
+    "w": 128,
+    "h": 105
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 14,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 148,
+    "t": 119,
+    "r": 297,
+    "b": 238,
+    "w": 149,
+    "h": 119
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 320,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 309,
+    "b": 238,
+    "w": 298,
+    "h": 125
+   },
+   "enemy": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "player": {
+    "l": 44,
+    "t": 160,
+    "r": 145,
+    "b": 238,
+    "w": 101,
+    "h": 77
+   },
+   "img": {
+    "l": 154,
+    "t": 126,
+    "r": 291,
+    "b": 238,
+    "w": 137,
+    "h": 112
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 9,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 200,
+    "t": 163,
+    "r": 330,
+    "b": 306,
+    "w": 131,
+    "h": 143
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 30,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 195,
+    "t": 152,
+    "r": 336,
+    "b": 306,
+    "w": 141,
+    "h": 155
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 191,
+    "t": 144,
+    "r": 339,
+    "b": 306,
+    "w": 148,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 21,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 186,
+    "t": 144,
+    "r": 338,
+    "b": 306,
+    "w": 152,
+    "h": 162
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 180,
+    "t": 132,
+    "r": 343,
+    "b": 306,
+    "w": 162,
+    "h": 174
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 10,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 375,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 364,
+    "b": 306,
+    "w": 353,
+    "h": 193
+   },
+   "enemy": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "player": {
+    "l": 50,
+    "t": 187,
+    "r": 170,
+    "b": 306,
+    "w": 120,
+    "h": 120
+   },
+   "img": {
+    "l": 173,
+    "t": 123,
+    "r": 350,
+    "b": 306,
+    "w": 177,
+    "h": 184
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 208,
+    "t": 177,
+    "r": 344,
+    "b": 358,
+    "w": 136,
+    "h": 181
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 31,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 202,
+    "t": 162,
+    "r": 350,
+    "b": 358,
+    "w": 147,
+    "h": 196
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 25,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 199,
+    "t": 152,
+    "r": 353,
+    "b": 358,
+    "w": 155,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 22,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 193,
+    "t": 152,
+    "r": 351,
+    "b": 358,
+    "w": 158,
+    "h": 206
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 16,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 188,
+    "t": 137,
+    "r": 357,
+    "b": 358,
+    "w": 169,
+    "h": 220
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 11,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 390,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 11,
+    "t": 113,
+    "r": 379,
+    "b": 358,
+    "w": 368,
+    "h": 245
+   },
+   "enemy": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "player": {
+    "l": 51,
+    "t": 206,
+    "r": 177,
+    "b": 358,
+    "w": 125,
+    "h": 152
+   },
+   "img": {
+    "l": 180,
+    "t": 125,
+    "r": 364,
+    "b": 358,
+    "w": 184,
+    "h": 233
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 3,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "servo_vampirico",
+  "d": {
+   "id": "servo_vampirico",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 437,
+   "atk": 75,
+   "src": "assets/images/enemies/crypt/servo_vampirico_combat_v1.webp",
+   "nat": [
+    773,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 705,
+    "t": -81,
+    "r": 941,
+    "b": 208,
+    "w": 236,
+    "h": 289
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 705,
+    "t": -81,
+    "r": 941,
+    "b": 208,
+    "w": 236,
+    "h": 289
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 54,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "noiva_palida",
+  "d": {
+   "id": "noiva_palida",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 495,
+   "atk": 85,
+   "src": "assets/images/enemies/crypt/noiva_palida_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 696,
+    "t": -104,
+    "r": 951,
+    "b": 208,
+    "w": 255,
+    "h": 312
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 696,
+    "t": -104,
+    "r": 951,
+    "b": 208,
+    "w": 255,
+    "h": 312
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 45,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "cavaleiro_noite",
+  "d": {
+   "id": "cavaleiro_noite",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 568,
+   "atk": 94,
+   "src": "assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp",
+   "nat": [
+    772,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 689,
+    "t": -120,
+    "r": 957,
+    "b": 208,
+    "w": 268,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 689,
+    "t": -120,
+    "r": 957,
+    "b": 208,
+    "w": 268,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 38,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "arauto_draven",
+  "d": {
+   "id": "arauto_draven",
+   "isMini": false,
+   "isBoss": false,
+   "hp": 655,
+   "atk": 105,
+   "src": "assets/images/enemies/crypt/arauto_draven_combat_v1.webp",
+   "nat": [
+    771,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 680,
+    "t": -120,
+    "r": 954,
+    "b": 208,
+    "w": 274,
+    "h": 328
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 680,
+    "t": -120,
+    "r": 954,
+    "b": 208,
+    "w": 274,
+    "h": 328
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 29,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "vampiro_anciao",
+  "d": {
+   "id": "vampiro_anciao",
+   "isMini": true,
+   "isBoss": false,
+   "hp": 1196,
+   "atk": 169,
+   "src": "assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp",
+   "nat": [
+    770,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -182,
+    "r": 1002,
+    "b": 208,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 670,
+    "t": -143,
+    "r": 964,
+    "b": 208,
+    "w": 293,
+    "h": 351
+   },
+   "player": {
+    "l": 434,
+    "t": -34,
+    "r": 651,
+    "b": 208,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 670,
+    "t": -143,
+    "r": 964,
+    "b": 208,
+    "w": 293,
+    "h": 351
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 19,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ },
+ {
+  "cls": "cavaleiro",
+  "w": 1366,
+  "id": "lorde_draven",
+  "d": {
+   "id": "lorde_draven",
+   "isMini": false,
+   "isBoss": true,
+   "hp": 1713,
+   "atk": 178,
+   "src": "assets/images/enemies/crypt/lorde_draven_combat_v1.webp",
+   "nat": [
+    769,
+    1024
+   ],
+   "bg": "url(\"http://127.0.0.1:37467/assets/images/backgrounds/cripta_sangrenta_arena_v1.webp\")",
+   "fit": "contain",
+   "tf": "none",
+   "stage": {
+    "l": 364,
+    "t": -156,
+    "r": 1002,
+    "b": 234,
+    "w": 638,
+    "h": 390
+   },
+   "enemy": {
+    "l": 657,
+    "t": -137,
+    "r": 976,
+    "b": 234,
+    "w": 319,
+    "h": 371
+   },
+   "player": {
+    "l": 434,
+    "t": -8,
+    "r": 651,
+    "b": 234,
+    "w": 217,
+    "h": 242
+   },
+   "img": {
+    "l": 657,
+    "t": -137,
+    "r": 976,
+    "b": 234,
+    "w": 319,
+    "h": 371
+   },
+   "insideStage": true,
+   "gapPlayerEnemy": 6,
+   "overflowX": 0,
+   "btns": [
+    "Atacar",
+    "Fugir",
+    "Golpe da Fé (5 MP)",
+    "Postura Defensiva ",
+    "Julgamento Sagrado",
+    "Menor +50 HP (1)",
+    "Mana P +30 MP (1)"
+   ]
+  },
+  "errors": [],
+  "failed": [
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/floresta_uivante_arena_v2.jpeg",
+   "404 http://127.0.0.1:37467/assets/images/backgrounds/pantano_podre_arena_v3_1.webp"
+  ],
+  "failedAll": 9
+ }
+]

@@ -1,0 +1,69 @@
+name: QA browser
+# Fonte: automacao QA M72 (Node + Chromium + WebKit, Playwright 1.62.1). Preview Cloudflare ate aprovacao dos gates = experimental.
+on:
+  workflow_dispatch:
+    inputs:
+      preview_url:
+        description: "URL do preview Cloudflare QA para o smoke HTTPS (opcional)"
+        required: false
+  pull_request:
+  push:
+    branches: ["feature/**", "chore/**"]
+permissions:
+  contents: read
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # teste de baseline Romar usa git show
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: node --test tests/*.test.cjs
+      - run: |
+          node --check src/game.js
+          node --check src/persistence.js
+          node --check src/combat-animator.js
+          node --check src/gorthak-visual.js
+  browser:
+    needs: node
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Playwright 1.62.1 isolado (so em tests/browser; nao altera o jogo)
+        working-directory: tests/browser
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.62.1
+          npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Suite ${{ matrix.engine }} (2 execucoes, gate M70)
+        working-directory: tests/browser
+        run: |
+          node run.cjs ${{ matrix.engine }}
+          node run.cjs ${{ matrix.engine }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-${{ matrix.engine }}
+          path: tests/browser/artifacts
+          if-no-files-found: ignore
+  smoke-preview:
+    if: ${{ github.event.inputs.preview_url != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          u="${{ github.event.inputs.preview_url }}"
+          curl -fsS -o /dev/null -w "index %{http_code}\n" "$u/"
+          for f in backgrounds/cripta_sangrenta_arena_v1 enemies/crypt/servo_vampirico_combat_v1 enemies/crypt/noiva_palida_combat_v1 enemies/crypt/cavaleiro_noite_combat_v1 enemies/crypt/arauto_draven_combat_v1 enemies/crypt/vampiro_anciao_combat_v1 enemies/crypt/lorde_draven_combat_v1; do
+            curl -fsS -o /dev/null -w "$f %{http_code} %{content_type} %{size_download}\n" "$u/assets/images/$f.webp"
+          done

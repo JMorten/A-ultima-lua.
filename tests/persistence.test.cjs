@@ -885,7 +885,10 @@ test('Natural portrait layout is opt-in, survives Scout art changes and never ch
   assert.equal(m.portraitLayout,'natural');
   assert.equal(m.portrait,`assets/images/enemies/swamp/${id}_combat_v3.png`);
  }
- assert.equal(e.run('MAPS.flatMap(map=>[...map.monsters,map.boss,map.miniBoss]).filter(m=>m && m.portraitLayout).length'),17);
+ // M72: 17 inimigos anteriores + os 6 da Cripta Sangrenta (arte recortada WebP, layout natural).
+ const crypt=e.run('MAPS[3]');
+ assert.deepEqual([...crypt.monsters,crypt.miniBoss,crypt.boss].filter(m=>m.portraitLayout==='natural').map(m=>m.id).sort(),['arauto_draven','cavaleiro_noite','lorde_draven','noiva_palida','servo_vampirico','vampiro_anciao']);
+ assert.equal(e.run('MAPS.flatMap(map=>[...map.monsters,map.boss,map.miniBoss]).filter(m=>m && m.portraitLayout).length'),17+6);
  const css=fs.readFileSync(path.join(root,'styles/game.css'),'utf8');
  assert.match(css,/\.portrait-ring\.portrait-natural\{height:auto;max-width:100%;\}/);
  assert.match(css,/\.portrait-ring\.portrait-natural > \.avatar-img-circle\{display:block;width:100%;height:auto;\}/);

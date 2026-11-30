@@ -40,6 +40,12 @@ const COMBAT_PRESENTATION = {
     acougueiro_trincheira:{ x:0.72, ground:0, w:0.52, h:0.82, ax:-0.5, ay:0 },
     orc_xama:{ x:0.72, ground:0, w:0.44, h:0.70, ax:-0.5, ay:0 },
     warlord_gorthak:{ x:0.72, ground:0, w:0.44, h:0.88, ax:-0.5, ay:0 },
+    servo_vampirico:{ x:0.72, ground:0, w:0.37, h:0.74, ax:-0.5, ay:0 },
+    noiva_palida:{ x:0.72, ground:0, w:0.40, h:0.80, ax:-0.5, ay:0 },
+    cavaleiro_noite:{ x:0.72, ground:0, w:0.42, h:0.84, ax:-0.5, ay:0 },
+    arauto_draven:{ x:0.71, ground:0, w:0.43, h:0.84, ax:-0.5, ay:0 },
+    vampiro_anciao:{ x:0.71, ground:0, w:0.46, h:0.90, ax:-0.5, ay:0 },
+    lorde_draven:{ x:0.71, ground:0, w:0.50, h:0.95, ax:-0.5, ay:0 },
   },
   ritualTargets:{
     totem_sangue:{ x:0.55, ground:0.02, w:0.34, h:0.72, ax:-0.5, ay:0 },
@@ -219,16 +225,18 @@ const MAPS = [
     miniBoss:{ id:'orc_xama', name:'Orc Xamã', emoji:'💀', portrait:'assets/images/enemies/trenches/orc_xama_transe.png', portraitLayout:'natural', hp:360, atk:48, def:20, xp:240, coinMin:75, coinMax:105, isMiniBoss:true },
   },
   {
-    name:'Cripta Sangrenta', sub:'Trono dos vampiros ancestrais', theme:'🧛', fam:'fam-vampiro',
+    name:'Cripta Sangrenta', sub:'Trono dos vampiros ancestrais', theme:'🧛', fam:'fam-vampiro', arenaBackground:'assets/images/backgrounds/cripta_sangrenta_arena_v1.webp',
     unlockLevel:13,
     monsters:[
-      { id:'servo_vampirico', name:'Servo Vampírico', emoji:'🧛', portrait:'assets/images/enemies/crypt/servo_vampirico.jpg', hp:300, atk:52, def:22, xp:170, coinMin:60, coinMax:85,  tier:0 },
-      { id:'noiva_palida',    name:'Noiva Pálida', emoji:'🧛‍♀️', portrait:'assets/images/enemies/crypt/noiva_palida.jpg', hp:340, atk:58, def:24, xp:190, coinMin:68, coinMax:95,  tier:1 },
-      { id:'cavaleiro_noite', name:'Cavaleiro da Noite', emoji:'🧛', portrait:'assets/images/enemies/crypt/cavaleiro_noite.jpg', hp:390, atk:64, def:28, xp:215, coinMin:78, coinMax:108, tier:2 },
-      { id:'vampiro_anciao',  name:'Vampiro Ancião', emoji:'🧛', portrait:'assets/images/enemies/crypt/vampiro_anciao.jpg', hp:450, atk:72, def:32, xp:245, coinMin:90, coinMax:125, tier:3 },
+      { id:'servo_vampirico', name:'Servo Vampírico', emoji:'🧛', portrait:'assets/images/enemies/crypt/servo_vampirico_combat_v1.webp', portraitLayout:'natural', hp:300, atk:52, def:22, xp:170, coinMin:60, coinMax:85,  tier:0 },
+      { id:'noiva_palida',    name:'Noiva Pálida', emoji:'🧛‍♀️', portrait:'assets/images/enemies/crypt/noiva_palida_combat_v1.webp', portraitLayout:'natural', hp:340, atk:58, def:24, xp:190, coinMin:68, coinMax:95,  tier:1 },
+      { id:'cavaleiro_noite', name:'Cavaleiro da Noite', emoji:'🧛', portrait:'assets/images/enemies/crypt/cavaleiro_noite_combat_v1.webp', portraitLayout:'natural', hp:390, atk:64, def:28, xp:215, coinMin:78, coinMax:108, tier:2 },
+      /* M72 — inversão aprovada: o Arauto passa a inimigo comum (tier 3, valores do antigo Vampiro Ancião comum). */
+      { id:'arauto_draven',   name:'Arauto de Draven', emoji:'🧛', portrait:'assets/images/enemies/crypt/arauto_draven_combat_v1.webp', portraitLayout:'natural', hp:450, atk:72, def:32, xp:245, coinMin:90, coinMax:125, tier:3 },
     ],
-    boss:{ id:'lorde_draven', name:'Lorde Draven', emoji:'🧛‍♂️', portrait:'assets/images/enemies/crypt/lorde_draven.jpg', hp:1080, atk:114, def:48, xp:600, coinMin:300, coinMax:450, isBoss:true },
-    miniBoss:{ id:'arauto_draven', name:'Arauto de Draven', emoji:'🧛', portrait:'assets/images/enemies/crypt/arauto_draven.jpg', hp:780, atk:110, def:45, xp:420, coinMin:160, coinMax:220, isMiniBoss:true },
+    boss:{ id:'lorde_draven', name:'Lorde Draven', emoji:'🧛‍♂️', portrait:'assets/images/enemies/crypt/lorde_draven_combat_v1.webp', portraitLayout:'natural', hp:1080, atk:114, def:48, xp:600, coinMin:300, coinMax:450, isBoss:true },
+    /* M72 — o Vampiro Ancião assume o papel de mini-chefe com os valores do antigo mini-chefe Arauto. */
+    miniBoss:{ id:'vampiro_anciao', name:'Vampiro Ancião', emoji:'🧛', portrait:'assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp', portraitLayout:'natural', hp:780, atk:110, def:45, xp:420, coinMin:160, coinMax:220, isMiniBoss:true },
   },
 ];
 

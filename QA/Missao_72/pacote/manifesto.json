@@ -1,0 +1,97 @@
+[
+  {
+    "arquivo": "arena_cripta_v1.png",
+    "dimensoes": [
+      1672,
+      941
+    ],
+    "modo": "RGB",
+    "alpha": null,
+    "bytes": 2748062,
+    "sha256": "eb2c3a25a6bbb8e2786d7e8032430cafef7a55a2ca611d36e26d5dafbdb515f3"
+  },
+  {
+    "arquivo": "servo_vampirico_v1.png",
+    "dimensoes": [
+      1090,
+      1443
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 1484399,
+    "sha256": "90c749bbb139150487a67df36e9493d32af201b82137152b4eda1cb3604d7a6a"
+  },
+  {
+    "arquivo": "noiva_palida_v1.png",
+    "dimensoes": [
+      1088,
+      1445
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 1718526,
+    "sha256": "859dcf693499109f638dc120086bc190fb4dbc540016b7e0706343e4b9114904"
+  },
+  {
+    "arquivo": "cavaleiro_noite_v1.png",
+    "dimensoes": [
+      1089,
+      1445
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 2139486,
+    "sha256": "ba59cdd8f4296746782bb5829902f4416700cbd732aabd632ccd467c3c93bcc0"
+  },
+  {
+    "arquivo": "arauto_draven_v2.png",
+    "dimensoes": [
+      1088,
+      1445
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 2067176,
+    "sha256": "e9829b92379a432d91c03e46a698aa5e343a4b626ca1191685459a4b4a3303e8"
+  },
+  {
+    "arquivo": "vampiro_anciao_v1.png",
+    "dimensoes": [
+      1088,
+      1446
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 2161948,
+    "sha256": "45442ebcdeca2439605ec744af22112bd773766da09d6754fbae30ccaa9cc185"
+  },
+  {
+    "arquivo": "lorde_draven_v1.png",
+    "dimensoes": [
+      1087,
+      1447
+    ],
+    "modo": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 2883723,
+    "sha256": "ec245f691da89e522e07c82da4fedfce5b815d75a582606c298e00bcecb402ee"
+  }
+]
