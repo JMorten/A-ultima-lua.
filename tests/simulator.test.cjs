@@ -14,3 +14,9 @@ test('simulador: nenhuma luta trava para as quatro classes e todos os inimigos',
     assert.ok(r.outcome === 'win' || r.outcome === 'loss', `${cls} ${en.id}: ${r.outcome}`);
   }
 });
+test('M74: item antigo de Mago/Arqueiro continua equipável com o requisito ajustado', () => {
+  const e = createEngine();
+  assert.equal(e.run('newPlayer("mago");player.magia=49;itemMeetsRequirements({classReq:"mago",statReq:{magia:57}})'), true);
+  assert.equal(e.run('player.magia=48;itemMeetsRequirements({classReq:"mago",statReq:{magia:57}})'), false);
+  assert.equal(e.run('newPlayer("arqueiro");player.atk=23;player.agilidade=20;itemMeetsRequirements({classReq:"arqueiro",statReq:{atk:25,agilidade:20}})'), true);
+});

@@ -92,6 +92,8 @@ test('temporary tools removed; later clue flow matches approved pacing over 300 
   const a=game(old,1),b=game(source,1);
   // Diferenças aprovadas neste snapshot: slot vazio Bracelete → Pernas e progresso futuro de T3.
   a('player.equipment=Object.fromEntries(Object.entries(player.equipment).map(([key,value])=>[key==="bracelet"?"legs":key,value]))');
+  // M74 (aprovado): atributos base das classes mudaram; o snapshot antigo recebe os atuais para comparar só o fluxo.
+  a('Object.assign(CLASSES,'+b('JSON.stringify(CLASSES)')+');recomputeStats();player.hp=player.hpMax;player.mp=player.mpMax');
   for(const run of [a,b])run('player.defeatedBosses=[0];getRomarDiscoveries().seen=["massacre"];var seed=12345,calls=0;Math.random=()=>{calls++;seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}');
   for(let i=0;i<300;i++){
     for(const run of [a,b]){

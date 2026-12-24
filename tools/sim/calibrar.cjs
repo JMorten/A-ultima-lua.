@@ -1,47 +1,55 @@
 'use strict';
-// Procura ajustes (só em memória; o jogo não é alterado) para uma faixa-alvo de dificuldade.
-// Alvos propostos, no nível recomendado com equipamento 'forjado': chefe 65%, mini-chefe 85%.
+// Busca (em memória) multiplicadores para as metas aprovadas: chefe 65%, mini-chefe 85%.
+// Botões: poder, vida e defesa de cada classe; vida+ataque de cada chefe e mini-chefe.
 const fs = require('node:fs'), path = require('node:path');
 const { createEngine } = require('./engine.cjs');
 const { measure, PROFILES, CLASSES } = require('./run.cjs');
-const TARGET = { boss: 0.65, mini: 0.85 }, LEVELS = [4, 8, 12, 16];
+const TARGET = { boss: 0.65, mini: 0.85 }, LEVELS = [4, 8, 12, 16], OUT = path.join(__dirname, 'calibracao.json');
 function apply(p) {
   const e = createEngine();
   e.run(`(()=>{const p=${JSON.stringify(p)};
-    for(const c in p.cls){ CLASSES[c].baseAtk*=p.cls[c]; CLASSES[c].atkG*=p.cls[c]; if(c==='mago'){CLASSES[c].baseMagia*=p.cls[c]; CLASSES[c].magiaG*=p.cls[c];} }
-    MAPS.forEach((m,i)=>{ for(const [k,key] of [['boss','boss'],['mini','miniBoss']]){ const s=p[k][i]; m[key].hp=Math.round(m[key].hp*s); m[key].atk=Math.round(m[key].atk*s); } });
+    for(const c in p.atk){ const k=CLASSES[c]; k.baseAtk*=p.atk[c]; k.atkG*=p.atk[c]; if(c==='mago'){k.baseMagia*=p.atk[c]; k.magiaG*=p.atk[c];}
+      k.baseHp*=p.hp[c]; k.hpG*=p.hp[c]; k.baseDef*=p.def[c]; k.defG*=p.def[c]; }
+    MAPS.forEach((m,i)=>{ for(const [g,key] of [['boss','boss'],['mini','miniBoss']]){ const s=p[g][i]; m[key].hp=Math.round(m[key].hp*s); m[key].atk=Math.round(m[key].atk*s); } });
   })()`);
   return e;
 }
-function evaluate(p, n, seedBase = 0, profile = 'forjado') {
+function evaluate(p, n, profile = 'forjado', seed0 = 0) {
   const e = apply(p), cells = [];
   for (const cls of CLASSES) for (let map = 0; map < 4; map++) for (const kind of ['mini', 'boss'])
-    cells.push({ cls, map, kind, ...measure(e, { cls, map, kind, level: LEVELS[map], ...PROFILES[profile], seed0: seedBase }, n) });
-  const loss = cells.reduce((s, c) => s + (c.win - TARGET[c.kind]) ** 2, 0) / cells.length
-    + 0.02 * Object.values(p.cls).reduce((s, v) => s + (v - 1) ** 2, 0) * 10;
+    cells.push({ cls, map, kind, ...measure(e, { cls, map, kind, level: LEVELS[map], ...PROFILES[profile], seed0 }, n) });
+  let loss = cells.reduce((s, c) => s + (c.win - TARGET[c.kind]) ** 2, 0) / cells.length;
+  for (const g of ['atk', 'hp', 'def']) loss += 0.05 * Object.values(p[g]).reduce((s, v) => s + (v - 1) ** 2, 0); // prefere mudanças pequenas
   return { loss, cells };
 }
-const clone = o => JSON.parse(JSON.stringify(o));
-let best = { cls: { mago: 1, arqueiro: 1, guerreiro: 1, cavaleiro: 1 }, mini: [1, 1, 1, 1], boss: [1, 1, 1, 1] };
-const before = evaluate(best, 600);
-let score = evaluate(best, 200).loss;
-for (const step of [0.12, 0.06, 0.03]) {
-  for (let pass = 0; pass < 4; pass++) {
+const one = () => ({ mago: 1, arqueiro: 1, guerreiro: 1, cavaleiro: 1 });
+function search(minutes) {
+  let st = fs.existsSync(OUT) && JSON.parse(fs.readFileSync(OUT)).busca;
+  if (!st) st = { p: { atk: one(), hp: one(), def: one(), mini: [1, 1, 1, 1], boss: [1, 1, 1, 1] }, step: 0.16, done: false };
+  const end = Date.now() + minutes * 60000;
+  const keys = [...['atk', 'hp', 'def'].flatMap(g => CLASSES.map(c => [g, c])), ...[0, 1, 2, 3].flatMap(i => [['boss', i], ['mini', i]])];
+  let score = evaluate(st.p, 150).loss;
+  while (!st.done && Date.now() < end) {
     let moved = false;
-    const keys = [...CLASSES.map(c => ['cls', c]), ...[0, 1, 2, 3].flatMap(i => [['boss', i], ['mini', i]])];
-    for (const [g, k] of keys) for (const d of [step, -step]) {
-      const cand = clone(best); cand[g][k] = +(cand[g][k] + d).toFixed(2);
-      if (cand[g][k] < 0.7 || cand[g][k] > 1.4) continue;
-      const s = evaluate(cand, 200).loss;
-      if (s < score - 0.0005) { best = cand; score = s; moved = true; break; }
+    for (const [g, k] of keys) {
+      if (Date.now() >= end) break;
+      for (const d of [st.step, -st.step]) {
+        const c = JSON.parse(JSON.stringify(st.p)); c[g][k] = +(c[g][k] + d).toFixed(2);
+        if (c[g][k] < 0.65 || c[g][k] > 1.5) continue;
+        const s = evaluate(c, 150).loss;
+        if (s < score - 0.0004) { st.p = c; score = s; moved = true; break; }
+      }
     }
-    if (!moved) break;
+    if (!moved && Date.now() < end) { st.step /= 2; if (st.step < 0.02) st.done = true; }
+  }
+  fs.writeFileSync(OUT, JSON.stringify({ busca: st }));
+  console.log('done', st.done, 'step', st.step, 'loss', score.toFixed(4), JSON.stringify(st.p));
+}
+function report(p) {
+  for (const [name, prof] of [['forjado', 'forjado'], ['sem forja', 'normal']]) {
+    const r = evaluate(p, 1000, prof, 424242); console.log('==', name, '(mini/chefe)');
+    for (const c of CLASSES) console.log(c.padEnd(10), [0, 1, 2, 3].map(m => r.cells.filter(x => x.cls === c && x.map === m).map(x => Math.round(x.win * 100) + '%').join('/')).join('  '));
   }
 }
-const after = evaluate(best, 600), normal = evaluate(best, 600, 0, 'normal');
-fs.writeFileSync(path.join(__dirname, 'calibracao.json'), JSON.stringify({ alvos: TARGET, niveis: LEVELS, ajustes: best, antes: before.cells, depois: after.cells, depoisSemForja: normal.cells }, null, 1));
-console.log(JSON.stringify(best));
-for (const [name, r] of [['antes', before], ['depois', after], ['sem forja', normal]]) {
-  console.log('==', name, 'loss', r.loss.toFixed(3), '(mini/boss por território)');
-  for (const c of CLASSES) console.log(c.padEnd(10), [0, 1, 2, 3].map(m => r.cells.filter(x => x.cls === c && x.map === m).map(x => Math.round(x.win * 100) + '%').join('/')).join('  '));
-}
+if (require.main === module) search(Number(process.argv[2] || 9));
+module.exports = { apply, evaluate, report };
