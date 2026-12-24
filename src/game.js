@@ -1209,9 +1209,68 @@ function craftQuote(id){
   if(r.result.art)item.artKey=r.result.art;
   return {recipeId:id,version:r.version,ingredients:r.ingredients.map(i=>({...i})),missing,item:JSON.stringify(item)};
 }
+// Aprimoramento (+1 a +3): só equipamento exclusivo da classe (arma do Alfa e peças da Forja).
+const UPGRADE_COSTS=[1,1,2]; // Fragmento Refinado para +1, +2 e +3
+const UPGRADE_STEP=0.08;     // cada nível soma 8% dos atributos originais (arredondado para cima)
+const UPGRADE_STATS=['atk','magia','def','agi','hp','mp'];
+function upgradedItem(item,level){
+  const next=JSON.parse(JSON.stringify(item));
+  const base=next.baseStats||Object.fromEntries(UPGRADE_STATS.filter(k=>next[k]>0).map(k=>[k,next[k]]));
+  for(const [k,v] of Object.entries(base))next[k]=v+Math.ceil(v*UPGRADE_STEP*level-1e-9);
+  next.baseStats=base;next.upgrade=level;
+  next.name=next.name.replace(/ \+\d$/,'')+' +'+level;
+  return next;
+}
+function upgradableItem(uid){
+  if(!player || typeof uid!=='string')return null;
+  const item=[...Object.values(player.equipment),...player.inventory].find(it=>it && it.uid===uid);
+  if(!item || (item.slot!=='weapon' && item.slot!=='armor') || item.classReq!==player.classKey)return null;
+  return item.origin==='craft' || item.uniqueEffect?.id==='alfa' ? item : null;
+}
+function upgradeQuote(uid){
+  if(!forgeAvailable())return null;
+  const item=upgradableItem(uid);
+  if(!item)return null;
+  const level=item.upgrade||0;
+  if(!Number.isSafeInteger(level) || level<0 || level>=UPGRADE_COSTS.length)return null;
+  const cost=UPGRADE_COSTS[level], have=player.materials?.fragmento_refinado||0;
+  return {uid,cost,have,item:JSON.stringify(item),result:JSON.stringify(upgradedItem(item,level+1))};
+}
+function previewUpgrade(uid){
+  if(!forgeAvailable())return;
+  ui.salvageConfirmation=null;ui.craftConfirmation=null;ui.upgradeConfirmation=upgradeQuote(uid);render();
+}
+function cancelUpgrade(){ui.upgradeConfirmation=null;render();}
+function confirmUpgrade(){
+  if(!forgeAvailable() || !ui.upgradeConfirmation)return false;
+  const preview=ui.upgradeConfirmation;
+  ui.upgradeConfirmation=null; // consome a requisição antes de qualquer escrita (toque duplo/reload)
+  const current=upgradeQuote(preview.uid);
+  if(!current || current.have<current.cost || JSON.stringify(current)!==JSON.stringify(preview)){showToast('Materiais ou equipamento mudaram. Confira novamente.');render();return false;}
+  const next=JSON.parse(JSON.stringify(player));
+  normalizeForgeEconomy(next);
+  next.materials.fragmento_refinado-=current.cost;
+  const upgraded=JSON.parse(current.result);
+  next.inventory=next.inventory.map(it=>it.uid===current.uid?upgraded:it);
+  for(const slot of Object.keys(next.equipment))if(next.equipment[slot]?.uid===current.uid)next.equipment[slot]=JSON.parse(current.result);
+  const saved=commitForgeTransaction(next);
+  if(saved){recomputeStats();showToast(upgraded.name+' aprimorado.');}
+  render();return saved;
+}
+function renderUpgradeSection(){
+  const items=new Map();
+  for(const it of [...Object.values(player.equipment),...player.inventory])if(it && upgradableItem(it.uid))items.set(it.uid,it);
+  const have=player.materials?.fragmento_refinado||0;
+  const rows=[...items.values()].map(it=>{
+    const q=upgradeQuote(it.uid);
+    return '<div class="forge-recipe"><p><strong>'+forgeText(it.name)+'</strong></p><p>'+forgeText(itemDesc(it))+'</p>'+
+      ((it.upgrade||0)>=UPGRADE_COSTS.length?'<p>Aprimoramento máximo.</p>':!q?'':'<p>Fragmento Refinado '+q.have+'/'+q.cost+'</p>'+(q.have>=q.cost?'<button class="enter-map-btn" onclick="previewUpgrade('+forgeText(JSON.stringify(it.uid))+')">APRIMORAR</button>':'<p>Materiais insuficientes.</p>'))+'</div>';
+  }).join('');
+  return '<h3>APRIMORAR</h3><p>Fragmento Refinado: '+have+'. Vem da desmontagem de equipamentos épicos e lendários.</p>'+(rows||'<p>Somente a arma do Alfa e as peças feitas na Forja podem ser aprimoradas.</p>');
+}
 function previewCraft(id){
   if(!forgeAvailable())return;
-  ui.salvageConfirmation=null;
+  ui.upgradeConfirmation=null;ui.salvageConfirmation=null;
   ui.craftConfirmation=craftQuote(id);render();
 }
 function cancelCraft(){ui.craftConfirmation=null;render();}
@@ -1285,7 +1344,7 @@ function salvageQuote(uid){
 }
 function previewSalvage(uid){
   if(!forgeAvailable())return;
-  ui.craftConfirmation=null;ui.salvageConfirmation=salvageQuote(uid);render();
+  ui.upgradeConfirmation=null;ui.craftConfirmation=null;ui.salvageConfirmation=salvageQuote(uid);render();
 }
 function cancelSalvage(){ui.salvageConfirmation=null;render();}
 function confirmSalvage(){
@@ -1312,6 +1371,11 @@ function renderForgeWorkshop(){
     const item=JSON.parse(preview.item);
     return '<h3>DESMONTAR</h3><p>'+forgeText(item.name)+' · '+forgeText(item.rarity)+'</p><p>'+forgeText(itemDesc(item))+'</p><p>Rendimento garantido:</p>'+Object.entries(preview.yields).map(([id,n])=>'<p>'+forgeText(MATERIAL_DEFS[id].name)+' · '+n+'</p>').join('')+'<p><strong>ESTE EQUIPAMENTO SERÁ DESTRUÍDO PERMANENTEMENTE.</strong></p><button class="enter-map-btn" onclick="confirmSalvage()">DESMONTAR</button><button class="enter-map-btn" onclick="cancelSalvage()">CANCELAR</button>';
   }
+  const up=ui.upgradeConfirmation;
+  if(up){
+    const before=JSON.parse(up.item), after=JSON.parse(up.result);
+    return '<h3>APRIMORAR</h3><p>'+forgeText(before.name)+' → <strong>'+forgeText(after.name)+'</strong></p><p>Antes: '+forgeText(itemDesc(before))+'</p><p>Depois: '+forgeText(itemDesc(after))+'</p><p>Custo: Fragmento Refinado · '+up.cost+'</p><p><strong>OS MATERIAIS SERÃO CONSUMIDOS.</strong></p><button class="enter-map-btn" onclick="confirmUpgrade()">APRIMORAR</button><button class="enter-map-btn" onclick="cancelUpgrade()">CANCELAR</button>';
+  }
   const eligible=player.inventory.filter(it=>salvageQuote(it.uid));
   const cc=ui.craftConfirmation;
   if(cc){
@@ -1328,7 +1392,7 @@ function renderForgeWorkshop(){
       (q&&!q.missing.length?'<button class="enter-map-btn" onclick="previewCraft('+forgeText(JSON.stringify(id))+')">FABRICAR</button>':'<p>Materiais insuficientes.</p>')+'</div>';
   }).join('');
   const ringLine=known.includes('anel_grande_mae_lua')?'':'<p>Receita do Anel da Grande Mãe Lua: ainda não descoberta (Devorador do Charco).</p>';
-  return '<h3>FABRICAR</h3><p>'+(known.length?'Receitas descobertas: '+known.map(id=>forgeText(RECIPE_DEFS[id].name)).join(', '):'Nenhuma receita conhecida.')+'</p>'+ringLine+recipeHtml+'<h3>DESMONTAR</h3>'+ (eligible.length?eligible.map(it=>'<button class="enter-map-btn" onclick="previewSalvage('+forgeText(JSON.stringify(it.uid))+')">'+forgeText(it.name)+' · '+forgeText(it.rarity)+'</button>').join(''):'<p>Nenhum equipamento elegível para desmontagem.</p>')+renderForgeMaterials();
+  return '<h3>FABRICAR</h3><p>'+(known.length?'Receitas descobertas: '+known.map(id=>forgeText(RECIPE_DEFS[id].name)).join(', '):'Nenhuma receita conhecida.')+'</p>'+ringLine+recipeHtml+renderUpgradeSection()+'<h3>DESMONTAR</h3>'+ (eligible.length?eligible.map(it=>'<button class="enter-map-btn" onclick="previewSalvage('+forgeText(JSON.stringify(it.uid))+')">'+forgeText(it.name)+' · '+forgeText(it.rarity)+'</button>').join(''):'<p>Nenhum equipamento elegível para desmontagem.</p>')+renderForgeMaterials();
 }
 
 // Lucas: cena transitória separada da progressão permanente.
@@ -1378,7 +1442,7 @@ function lucasSceneAction(action){
   if(scene==='unlock' && action==='finish'){
     state.discovered=true;state.forgeUnlocked=true;state.waitExplorations=0;ui.lucasScene=null;render();return;
   }
-  if(scene==='workshop' && action==='finish'){ui.salvageConfirmation=null;ui.craftConfirmation=null;ui.lucasScene=null;render();}
+  if(scene==='workshop' && action==='finish'){ui.salvageConfirmation=null;ui.craftConfirmation=null;ui.upgradeConfirmation=null;ui.lucasScene=null;render();}
 }
 function renderLucasScene(){
   const scenes={
@@ -1395,7 +1459,7 @@ function renderLucasScene(){
   const title=getLucasProgress().discovered && ui.lucasScene.startsWith('fragment')?'LUCAS, O FERREIRO MARCADO':scene.title;
   const art=!['sound','approach'].includes(ui.lucasScene)?`<img class="romar-discovery-art" src="${LUCAS_ART}" alt="Lucas" onerror="this.style.display='none'">`:'';
   const body=ui.lucasScene==='workshop'?renderForgeWorkshop():scene.text.map(t=>`<p>${t}</p>`).join('');
-  return `<article class="romar-discovery interactive-card">${art}<div class="romar-discovery-text"><h2>${title}</h2>${body}${ui.salvageConfirmation?'':scene.buttons.map(b=>`<button type="button" class="enter-map-btn" onclick="lucasSceneAction('${b[0]}')">${b[1]}</button>`).join('')}</div></article>`;
+  return `<article class="romar-discovery interactive-card">${art}<div class="romar-discovery-text"><h2>${title}</h2>${body}${ui.salvageConfirmation||ui.upgradeConfirmation?'':scene.buttons.map(b=>`<button type="button" class="enter-map-btn" onclick="lucasSceneAction('${b[0]}')">${b[1]}</button>`).join('')}</div></article>`;
 }
 
 const FOREST_EVENTS = [

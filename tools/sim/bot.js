@@ -29,11 +29,12 @@ function simHero(o){
     if(slot==='weapon' && item.twoHanded) player.equipment.shield=null;
     if(slot==='shield' && player.equipment.weapon && player.equipment.weapon.twoHanded) return;
     player.equipment[slot]=item; recomputeStats(); };
+  const up=(item,slot)=>o.upgrade&&(slot==='weapon'||slot==='armor')?upgradedItem(item,o.upgrade):item;
   for(let i=0;i<(o.drops||0);i++){ const map=o.map>0 && i%2===0 ? o.map-1 : o.map; equip(generateItem(map, i%4, false)); }
   if(o.forge && player.level>=MAPS[1].unlockLevel){ for(const id of ['forja_arma_'+o.cls,'forja_armadura_'+o.cls,'anel_grande_mae_lua']){ const r=RECIPE_DEFS[id];
-      equip(Object.assign({slot:r.resultSlot,classReq:r.classReq,rarity:'raro',atk:0,def:0,hp:0,mp:0,magia:0,agi:0,levelReq:MAPS[1].unlockLevel,statReq:{},name:r.name},r.result.stats)); } }
+      equip(up(Object.assign({slot:r.resultSlot,classReq:r.classReq,rarity:'raro',atk:0,def:0,hp:0,mp:0,magia:0,agi:0,levelReq:MAPS[1].unlockLevel,statReq:{},name:r.name},r.result.stats),r.resultSlot)); } }
   // Arma do Alfa: usada no Pântano; depois só se ainda for a melhor.
-  if(o.alfa && o.map>=1){ const w=generateBossUnique(0); if(o.map===1 || simScore(w,o.cls)>=simScore(player.equipment.weapon,o.cls)){ player.equipment.weapon=w; recomputeStats(); } }
+  if(o.alfa && o.map>=1){ const w=up(generateBossUnique(0),'weapon'); if(o.map===1 || simScore(w,o.cls)>=simScore(player.equipment.weapon,o.cls)){ player.equipment.weapon=w; recomputeStats(); } }
   player.hp=player.hpMax; player.mp=player.mpMax;
 }
 
