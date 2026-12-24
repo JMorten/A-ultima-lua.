@@ -32,6 +32,8 @@ function simHero(o){
   for(let i=0;i<(o.drops||0);i++){ const map=o.map>0 && i%2===0 ? o.map-1 : o.map; equip(generateItem(map, i%4, false)); }
   if(o.forge && player.level>=MAPS[1].unlockLevel){ for(const id of ['forja_arma_'+o.cls,'forja_armadura_'+o.cls,'anel_grande_mae_lua']){ const r=RECIPE_DEFS[id];
       equip(Object.assign({slot:r.resultSlot,classReq:r.classReq,rarity:'raro',atk:0,def:0,hp:0,mp:0,magia:0,agi:0,levelReq:MAPS[1].unlockLevel,statReq:{},name:r.name},r.result.stats)); } }
+  // Arma do Alfa: usada no Pântano; depois só se ainda for a melhor.
+  if(o.alfa && o.map>=1){ const w=generateBossUnique(0); if(o.map===1 || simScore(w,o.cls)>=simScore(player.equipment.weapon,o.cls)){ player.equipment.weapon=w; recomputeStats(); } }
   player.hp=player.hpMax; player.mp=player.mpMax;
 }
 
@@ -44,7 +46,7 @@ function simAct(potions){
     const heal=ready.find(s=>s.heal&&can(s)); if(heal){ usarSkill(heal.id); return; }
     for(const k of ['hp_major','hp_medium','hp']) if(potions && player.consumables[k]>0){ usarConsumivelBatalha(k); return; }
   }
-  const buff=(player.classKey==='arqueiro'||player.classKey==='cavaleiro')?null:ready.find(s=>s.buff&&can(s));
+  const buff=(player.classKey==='arqueiro'||player.classKey==='cavaleiro')&&!hasAlfaWeapon()?null:ready.find(s=>s.buff&&can(s));
   if(buff && ui.monster.hp>ui.monster.hpMax*0.6 && !ui.buffs.atkBoost && !ui.buffs.critBoost && !ui.buffs.defBoost){ usarSkill(buff.id); return; }
   const hit=ready.filter(s=>s.mult&&can(s)).sort((a,b)=>b.mult-a.mult)[0];
   if(hit){ usarSkill(hit.id); return; }

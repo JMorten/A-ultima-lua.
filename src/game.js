@@ -668,6 +668,28 @@ function generateItem(mapIndex, tier, isBoss, forceMinRarity){
   return item;
 }
 
+// M74: armas-assinatura do Alfa, uma por classe, com efeito preso à própria habilidade.
+const ALFA_EFFECTS={
+  mago:'Legado do Alfa: habilidade crítica devolve 35% do MP gasto',
+  arqueiro:'Legado do Alfa: Foco Predador não gasta o turno',
+  guerreiro:'Legado do Alfa: Investida rouba o dobro de vida',
+  cavaleiro:'Legado do Alfa: Postura Defensiva não gasta o turno'
+};
+const ALFA_FREE_BUFF={arqueiro:'foco_predador',cavaleiro:'postura_defensiva'};
+function hasAlfaWeapon(){
+  const w=player.equipment.weapon;
+  return !!(w && w.uniqueEffect && w.uniqueEffect.id==='alfa' && w.classReq===player.classKey);
+}
+// Entregue uma única vez; quem já havia vencido o Alfa recebe na próxima vitória sobre ele.
+function grantAlfaWeapon(m){
+  if(m.id!=='alfa_matilha' || player.alfaWeaponGranted)return;
+  const item=generateBossUnique(0);
+  player.alfaWeaponGranted=true;
+  player.inventory.push(item);
+  player.newItemCount=(player.newItemCount||0)+1;
+  logPush(`<span class="log-drop">Arma do Alfa: ${item.name} (${itemDesc(item)})</span>`);
+  popNotif({ eyebrow:'ARMA-ASSINATURA', title:item.name, sub:itemDesc(item), persist:true });
+}
 function generateBossUnique(mapIndex){
   if(mapIndex!==0) return null;
   const classKey=player.classKey;
@@ -677,13 +699,13 @@ function generateBossUnique(mapIndex){
   item.statReq=buildStatReq(classKey,'épico',0); item.name=names[classKey]; item.twoHanded=false;
   item.artKey={mago:'staff',arqueiro:'bow_unique',guerreiro:'hammer_unique',cavaleiro:'sword_unique'}[classKey];
   item.atk=0; item.def=0; item.hp=0; item.magia=0; item.agi=0;
-  if(classKey==='mago') item.magia=16;
-  else if(classKey==='arqueiro'){ item.atk=10; item.agi=8; }
-  else if(classKey==='guerreiro') item.atk=18;
-  else { item.atk=13; item.def=5; }
+  if(classKey==='mago') item.magia=8;
+  else if(classKey==='arqueiro'){ item.atk=6; item.agi=3; }
+  else if(classKey==='guerreiro'){ item.atk=6; item.agi=2; }
+  else { item.atk=11; item.def=3; }
   item.affixes=[{key:'crit',label:'Marca do Alfa',value:.07},{key:'execute',label:'Predador Supremo',value:.14}];
   delete item.salvageProfile;
-  item.uniqueEffect={id:'alfa',desc:'Legado do Alfa: crítico e dano de execução elevados'};
+  item.uniqueEffect={id:'alfa',desc:ALFA_EFFECTS[classKey]};
   item.value=180;
   return item;
 }
@@ -1163,9 +1185,9 @@ const RECIPE_DEFS={
 };
 for(const [cls,gear] of Object.entries(FORGE_CLASS_GEAR)){
   RECIPE_DEFS['forja_arma_'+cls]={name:gear.weapon.name+' da Forja de Lucas',version:1,resultSlot:'weapon',craftable:true,learn:'base',classReq:cls,
-    ingredients:[{materialId:gear.main,quantity:5},{materialId:'lodo_viscoso',quantity:2}],result:gear.weapon};
+    ingredients:[{materialId:gear.main,quantity:cls==='mago'?2:5},{materialId:'lodo_viscoso',quantity:2}],result:gear.weapon};
   RECIPE_DEFS['forja_armadura_'+cls]={name:gear.armor.name+' da Forja de Lucas',version:1,resultSlot:'armor',craftable:true,learn:'base',classReq:cls,
-    ingredients:[{materialId:gear.main,quantity:6},{materialId:'lodo_viscoso',quantity:3}],result:gear.armor};
+    ingredients:[{materialId:gear.main,quantity:cls==='mago'?2:6},{materialId:'lodo_viscoso',quantity:3}],result:gear.armor};
 }
 function forgeRecipeKnown(id){
   const r=RECIPE_DEFS[id];
@@ -1226,7 +1248,7 @@ function grantSwampForgeRewards(m){
       player.recipePity[id]=attempt;
       if(Math.random()<GREAT_MOTHER_RECIPE_CHANCES[attempt-1]){
         player.knownRecipes.push(id);delete player.recipePity[id];
-        popNotif({eyebrow:'RECEITA DESCOBERTA',title:'ANEL DA GRANDE MÃE LUA',sub:'Lucas poderá utilizar esse conhecimento na Forja. Fabricação ainda indisponível.',persist:true});
+        popNotif({eyebrow:'RECEITA DESCOBERTA',title:'ANEL DA GRANDE MÃE LUA',sub:'Lucas já pode usar esse conhecimento na Forja.',persist:true});
       }
     }
   }else if(!m.isBoss && !m.isMiniBoss && MAPS[1].monsters.some(monster=>monster.id===m.id) && Math.random()<SWAMP_SLUDGE_CHANCE){
@@ -1332,6 +1354,7 @@ function advanceLucasExploration(){
 function showLucasScene(scene){ui.lucasScene=scene;ui.mapIndex=1;ui.tab='mapa';render();}
 function hasForgedGear(){
   return ['weapon','armor'].every(slot=>{
+    if(slot==='weapon' && hasAlfaWeapon())return true;
     const recipe=RECIPE_DEFS[(slot==='weapon'?'forja_arma_':'forja_armadura_')+player.classKey];
     const item=player.equipment[slot];
     return !!(recipe && item && item.name===recipe.result.name);
@@ -2445,6 +2468,14 @@ function usarSkill(skillId){
       ui.buffs.defBoost = { turnsLeft: skill.buffTurns + 1, mult: skill.buffMult };
       logPush(`<span class="log-good">Você usa ${skill.icon} ${skill.name}! Defesa +${Math.round((skill.buffMult-1)*100)}% por ${skill.buffTurns} turnos.</span>`);
     }
+    if(hasAlfaWeapon() && ALFA_FREE_BUFF[player.classKey]===skill.id && ui.monster.id!=='romar'){
+      // Sem contra-ataque: a duração não perde o turno que o buff normal consome.
+      const buff=skill.buff==='crit'?ui.buffs.critBoost:ui.buffs.defBoost;
+      buff.turnsLeft=skill.buffTurns;
+      logPush('<span class="log-good">Legado do Alfa: você não perde o turno.</span>');
+      render();
+      return;
+    }
     monsterCounterTurn(true,skill.id==='postura_defensiva' ? 'defense' : 'support');
     return;
   }
@@ -2476,8 +2507,14 @@ function usarSkill(skillId){
     impacts.push(extra.dmg);
     logPush(`<span class="log-drop">⚡ Ataque extra! +${extra.dmg}${extra.isCrit?' (crítico!)':''} de dano adicional.</span>`);
   }
+  if(player.classKey==='mago' && isCrit && hasAlfaWeapon()){
+    const refund=Math.max(1,Math.floor(getSkillMpCost(skill)*0.35));
+    player.mp=Math.min(player.mpMax,player.mp+refund);
+    logPush(`<span class="log-mp">Legado do Alfa recupera ${refund} MP.</span>`);
+  }
   if(skill.lifesteal){
-    const heal = Math.round(totalDmg*skill.lifesteal);
+    const boost = skill.id==='investida' && hasAlfaWeapon() ? 2 : 1;
+    const heal = Math.round(totalDmg*skill.lifesteal*boost);
     player.hp = Math.min(player.hpMax, player.hp+heal);
     floatNumber('player', '+'+heal, 'heal');
     logPush(`<span class="log-good">Você absorve ${heal} de HP.</span>`);
@@ -2744,6 +2781,7 @@ function handleVictory(m){
     popNotif({ eyebrow:'ITEM RARO CONQUISTADO', title:'Tônico da Fúria da Caçada', sub:'+30% de XP por abate ao usar' });
   }
 
+  grantAlfaWeapon(m);
   grantSwampForgeRewards(m);
   popNotif({
     eyebrow:'VITÓRIA',

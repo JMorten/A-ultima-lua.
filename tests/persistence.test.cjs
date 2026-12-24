@@ -1238,7 +1238,7 @@ test('first Romar clue ignores other maps/bosses; storage failure keeps old save
 });
 test('tonic combat drop boundaries and event multiplier; special corpse source unchanged',()=>{
  for(const [template,chance] of [['MAPS[0].monsters[0]',.006],['MAPS[0].miniBoss',.016],['MAPS[0].boss',.024]])for(const mult of [1,2])for(const success of [false,true]){
-  const e=fresh();e.run('isXpEventActive=()=>'+(mult===2)+';startBattle(0,'+template+','+(template.endsWith('boss'))+');var rolls=[.99,.99,.99,'+((mult===2&&template!=='MAPS[0].monsters[0]')?'.99,':'')+(chance*mult+(success?-.000001:0))+'];Math.random=()=>rolls.length?rolls.shift():.99;generateItem=()=>({uid:"it900",name:"Test",slot:"weapon",rarity:"épico",atk:1});handleVictory(ui.monster)');
+  const e=fresh();e.run('player.alfaWeaponGranted=true;isXpEventActive=()=>'+(mult===2)+';startBattle(0,'+template+','+(template.endsWith('boss'))+');var rolls=[.99,.99,.99,'+((mult===2&&template!=='MAPS[0].monsters[0]')?'.99,':'')+(chance*mult+(success?-.000001:0))+'];Math.random=()=>rolls.length?rolls.shift():.99;generateItem=()=>({uid:"it900",name:"Test",slot:"weapon",rarity:"épico",atk:1});handleVictory(ui.monster)');
   assert.equal(e.run('player.consumables.xpbuff'),success?1:0,template+' '+mult+' '+success);
  }
  const e=fresh();e.run('pendingForestEvent={id:"corpse"};Math.random=()=>.99;resolveForestEvent(true)');assert.equal(e.run('player.consumables.xpbuff'),1);
@@ -1309,13 +1309,13 @@ test('M73: crafting consumes exact cost once, creates a unique persisted equippa
   const m=MAIN[cls],e=craftFixture(cls,{[m]:12,lodo_viscoso:5});
   e.run('previewCraft("forja_arma_'+cls+'")');
   assert.equal(e.run('confirmCraft()'),true);assert.equal(e.run('confirmCraft()'),false);
-  assert.equal(e.run('player.materials.'+m),7);assert.equal(e.run('player.materials.lodo_viscoso'),3);
+  assert.equal(e.run('player.materials.'+m),cls==='mago'?10:7);assert.equal(e.run('player.materials.lodo_viscoso'),3);
   assert.equal(e.run('player.inventory.length'),1);
   const item=JSON.parse(e.run('JSON.stringify(player.inventory[0])'));
   assert.equal(item.origin,'craft');assert.equal(item.recipeId,'forja_arma_'+cls);assert.equal(item.classReq,cls);assert.equal(item.slot,'weapon');assert.equal(item.rarity,'raro');
   assert.ok(item.salvageProfile);assert.ok(/^it\d+$/.test(item.uid));
   const saved=JSON.parse(e.storage.get('a-ultima-lua.checkpoint'));
-  assert.equal(saved.player.inventory.length,1);assert.equal(saved.player.materials[m],7);
+  assert.equal(saved.player.inventory.length,1);assert.equal(saved.player.materials[m],cls==='mago'?10:7);
   e.run('player.atk=999;player.def=999;player.magia=999;player.agilidade=999;equipItem("'+item.uid+'")');
   assert.equal(e.run('player.equipment.weapon&&player.equipment.weapon.uid'),item.uid);assert.equal(e.run('player.inventory.length'),0);
  }
