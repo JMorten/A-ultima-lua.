@@ -334,7 +334,7 @@ let ui = {
 const EXP_DIFFICULTY_MULT = 3.6;
 function xpToNext(level){ return Math.round((35 + level*26) * EXP_DIFFICULTY_MULT); }
 
-const DEATH_XP_PENALTY = 0.35; // perde 35% do XP total acumulado ao morrer
+const DEATH_XP_PENALTY = 0.35; // perde 35% do XP do nível atual ao morrer (sem cair de nível)
 
 /* ---- Eventos globais por tempo: se alternam num único ciclo, nunca simultâneos ----
    Um evento COMEÇA a cada 15 min, alternando tipo. Duração de cada um continua 3 min.
@@ -2531,15 +2531,14 @@ function handleDefeat(){
   if(typeof EnemyCombatVisual!=='undefined')EnemyCombatVisual.destroy();
   if(ui.monster && ui.monster.id==='romar'){ romarNonlethalDefeat(); return; }
   ui.inBattle = false;
-  const oldLevel = player.level;
-  const lost = Math.round(player.totalXp * DEATH_XP_PENALTY);
-  player.totalXp = Math.max(0, player.totalXp - lost);
-  const reconciliation=recomputeLevelFromXp();
+  // M74 (aprovado): a perda sai apenas do XP do nível atual; nunca há queda de nível.
+  const lost = Math.round(progressionFromXp(player.totalXp).xp * DEATH_XP_PENALTY);
+  player.totalXp -= lost;
+  recomputeLevelFromXp();
   refreshProgressionDependencies();
   player.hp = Math.round(player.hpMax*0.5);
-  const deleveled = player.level < oldLevel;
-  logPush(`<span class="log-bad">Você caiu em batalha e perdeu ${lost} de experiência${deleveled?` — voltando ao nível ${player.level}`:''}.</span>`);
-  popNotif({ eyebrow:'DERROTA', title: deleveled ? `Nível reduzido para ${player.level}` : `-${lost} XP`, sub: deleveled ? `Nível ${oldLevel} → ${player.level}. ${reconciliation.removed} pontos de atributos removidos (${reconciliation.freeRemoved} livres e ${reconciliation.investedRemoved} distribuídos).` : 'A escuridão cobra um preço alto', persist:true, returnToMap:true });
+  logPush(`<span class="log-bad">Você caiu em batalha e perdeu ${lost} de experiência.</span>`);
+  popNotif({ eyebrow:'DERROTA', title:`-${lost} XP`, sub:'A escuridão cobra seu preço, mas seu nível permanece.', persist:true, returnToMap:true });
   ui.monster = null;
   ui.locked = false;
 }
@@ -3413,7 +3412,7 @@ function renderStatusTab(){
           ['defesa','DEF · Defesa', player.allocated.defesa, '+1 DEF por ponto; mitigação e requisitos de armaduras/escudos.'],
         ];
         return `<p style="font-size:12.5px;color:var(--bone-dim);margin:0 0 8px;">Você recebe <b style="color:var(--gold)">5 pontos por nível</b>. Disponíveis agora: <b style="color:${available>0?'var(--gold)':'var(--bone-dim)'}">${available}</b>.</p>
-        <p class="death-budget-note" style="color:var(--bone-dim);margin:0 0 14px;">A morte remove 35% da experiência total e pode reduzir seu nível e os pontos correspondentes. Primeiro são retirados os pontos livres; investimentos excedentes são reduzidos proporcionalmente. Use +/− para planejar. Nada é aplicado antes de <b style="color:var(--bone)">Confirmar distribuição</b>.</p>
+        <p class="death-budget-note" style="color:var(--bone-dim);margin:0 0 14px;">A morte remove 35% da experiência do nível atual e nunca reduz seu nível. Use +/− para planejar. Nada é aplicado antes de <b style="color:var(--bone)">Confirmar distribuição</b>.</p>
         <div class="alloc-grid">
           ${defs.map(([key,label,val,desc])=>{
             const pend = ui.pendingAlloc[key]||0;

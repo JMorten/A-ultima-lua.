@@ -1166,19 +1166,18 @@ test('Ritual persistence: lethal retaliation saves zero before defeat; ordinary 
 });
 
 
-test('attribute budget: consecutive multi-level deaths and recovery never duplicate points',()=>{
- const e=fresh();e.run('player.totalXp=totalXpForLevel(15);recomputeLevelFromXp();recomputeStats();ui.pendingAlloc.forca=25;ui.pendingAlloc.vitalidade=35;confirmAlloc();requestCheckpoint()');
+test('M74 death: only current-level XP is lost; level and attribute points never drop, even repeatedly',()=>{
+ const e=fresh();e.run('player.totalXp=totalXpForLevel(15)+1000;recomputeLevelFromXp();recomputeStats();ui.pendingAlloc.forca=25;ui.pendingAlloc.vitalidade=35;confirmAlloc();requestCheckpoint()');
+ const allocated=e.run('JSON.stringify([player.allocated,player.statPoints])');let xp=1000;
  for(let n=0;n<6;n++){
-  const before=e.run('player.statPoints+Object.values(player.allocated).reduce((a,b)=>a+b,0)');
-  e.run('startBattle(1,MAPS[1].monsters[0],false);handleDefeat()');
-  assert.equal(e.run('player.statPoints+Object.values(player.allocated).reduce((a,b)=>a+b,0)'),e.run('(player.level-1)*5'));
-  assert.ok(e.run('player.level')<15);assert.ok(e.run('player.statPoints')>=0);
-  assert.ok(before>=e.run('(player.level-1)*5'));e.close();
-  const loaded=boot(e.storage);loaded.run('continueSavedGame()');
-  assert.equal(loaded.run('JSON.stringify(player.allocated)'),e.run('JSON.stringify(player.allocated)'));
-  e.run('player.totalXp=totalXpForLevel(15);recomputeLevelFromXp();recomputeStats();requestCheckpoint()');
-  assert.equal(e.run('player.statPoints+Object.values(player.allocated).reduce((a,b)=>a+b,0)'),70);
+  e.run('startBattle(1,MAPS[1].monsters[0],false);handleDefeat()');xp-=Math.round(xp*0.35);
+  assert.equal(e.run('player.level'),15);assert.equal(e.run('player.xp'),xp);
+  assert.equal(e.run('player.totalXp'),e.run('totalXpForLevel(15)')+xp);
+  assert.equal(e.run('JSON.stringify([player.allocated,player.statPoints])'),allocated);e.close();
+  const loaded=boot(e.storage);loaded.run('continueSavedGame()');assert.equal(loaded.run('player.level'),15);assert.equal(loaded.run('player.xp'),xp);
  }
+ e.run('player.totalXp=totalXpForLevel(15);recomputeLevelFromXp();startBattle(1,MAPS[1].monsters[0],false);handleDefeat()');
+ assert.equal(e.run('player.level'),15);assert.equal(e.run('player.xp'),0);
 });
 test('attribute budget removes free points first, then proportional investments deterministically',()=>{
  const e=fresh();e.run('player.level=3;player.statPoints=10;player.allocated.forca=8;player.allocated.vitalidade=2');
@@ -1253,11 +1252,11 @@ test('distinct legacy saves each retain an untouched backup without overwriting 
  assert.equal(e.storage.get('a-ultima-lua.checkpoint.before-attribute-reconciliation-v1.1'),second);
  assert.equal(b.run('player.allocated.magia+player.allocated.forca'),0);
 });
-test('consecutive deaths across several levels keep exact attribute budget and reload is idempotent',()=>{
+test('consecutive deaths keep level and exact attribute budget and reload is idempotent',()=>{
  let e=fresh();e.run('player.totalXp=totalXpForLevel(25);recomputeLevelFromXp();player.allocated.forca=80;player.allocated.vitalidade=40;player.statPoints=0;requestCheckpoint()');
  for(let n=0;n<5;n++){
   const oldLevel=e.run('player.level');e.run('startBattle(1,MAPS[1].monsters[0],false);handleDefeat()');
-  assert.ok(e.run('player.level')<oldLevel);assert.equal(e.run('ATTRIBUTE_KEYS.reduce((n,k)=>n+player.allocated[k],player.statPoints)'),e.run('(player.level-1)*5'));
+  assert.equal(e.run('player.level'),oldLevel);assert.equal(e.run('ATTRIBUTE_KEYS.reduce((n,k)=>n+player.allocated[k],player.statPoints)'),e.run('(player.level-1)*5'));
   e.close();const before=e.run('JSON.stringify(player.allocated)');e=boot(e.storage);e.run('continueSavedGame()');assert.equal(e.run('JSON.stringify(player.allocated)'),before);
  }
 });
