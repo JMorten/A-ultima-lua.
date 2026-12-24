@@ -32,9 +32,9 @@ test('Cripta M72: Arauto é inimigo comum (tier 3) e o Vampiro Ancião é o mini
   const arauto = m.monsters[3];
   assert.deepEqual([arauto.hp,arauto.atk,arauto.def,arauto.xp,arauto.coinMin,arauto.coinMax],[450,72,32,245,90,125]);
   assert.equal(m.miniBoss.id,'vampiro_anciao'); assert.equal(m.miniBoss.isMiniBoss,true); assert.equal(m.miniBoss.name,'Vampiro Ancião');
-  assert.deepEqual([m.miniBoss.hp,m.miniBoss.atk,m.miniBoss.def,m.miniBoss.xp,m.miniBoss.coinMin,m.miniBoss.coinMax],[780,110,45,420,160,220]);
+  assert.deepEqual([m.miniBoss.hp,m.miniBoss.atk,m.miniBoss.def,m.miniBoss.xp,m.miniBoss.coinMin,m.miniBoss.coinMax],[811,114,45,420,160,220]);
   assert.equal(m.boss.id,'lorde_draven'); assert.equal(m.boss.isBoss,true);
-  assert.deepEqual([m.boss.hp,m.boss.atk,m.boss.def,m.boss.xp,m.boss.coinMin,m.boss.coinMax],[1080,114,48,600,300,450]);
+  assert.deepEqual([m.boss.hp,m.boss.atk,m.boss.def,m.boss.xp,m.boss.coinMin,m.boss.coinMax],[1145,121,48,600,300,450]);
   assert.equal(m.unlockLevel,13);
   const ids = [...m.monsters,m.miniBoss,m.boss].map(x=>x.id);
   assert.equal(new Set(ids).size, 6); assert.deepEqual([...ids].sort(), [...CRYPT].sort());

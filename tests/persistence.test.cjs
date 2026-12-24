@@ -486,7 +486,7 @@ function lordBattle(){
 }
 function lordTurn(e){const out=e.run('resolveEnemyAttack()');e.run('tickCooldowns()');return out;}
 test('Senhor base stats unchanged; Domain after three normal actions, telegraph no damage, Atolado two actions x0.75',()=>{
- const e=lordBattle();assert.equal(e.run('ui.monster.hpMax'),761);assert.equal(e.run('ui.monster.atk'),78);assert.equal(e.run('ui.monster.def'),30);
+ const e=lordBattle();assert.equal(e.run('ui.monster.hpMax'),806);assert.equal(e.run('ui.monster.atk'),83);assert.equal(e.run('ui.monster.def'),30);
  const dodge=e.run('getDodgeChance()');
  for(let n=0;n<3;n++)assert.equal(lordTurn(e).damage,20);
  const hp=e.run('player.hp');assert.equal(lordTurn(e).damage,0);
@@ -529,7 +529,7 @@ test('Submerged accepts existing nonoffensive posture, and next response is dela
  assert.equal(e.run('ui.monster.submerged'),true);e.tick();assert.equal(e.run('ui.monster.submerged'),false);
 });
 test('Drain telegraph, x1.5 damage, effective damage healing, 8% cap, full HP cap and dodge',()=>{
- for(const [hp,base,monsterHp,expectedHeal] of [[60,100,100,21],[10000,10000,100,60],[1000,100,758,3]]){
+ for(const [hp,base,monsterHp,expectedHeal] of [[60,100,100,21],[10000,10000,100,64],[1000,100,803,3]]){
   const e=lordBattle();e.run('ui.monster.hp=200;ui.monster.swampNormals=3;ui.monster.swampNextDomain=false;ui.monster.swampNextOffense="drain"');
   assert.equal(lordTurn(e).damage,0);assert.equal(e.run('ui.monster.swampPrepared'),'drain');
   e.run('player.hp='+hp+';ui.monster.hp='+monsterHp+';calcDamage=()=>'+base);
@@ -729,11 +729,11 @@ function gorthakAction(e){
 
 test('Gorthak V1 uses approved base stats and boss scaling without mutating templates',()=>{
  const e=gorthakBattle(),template=e.run('JSON.stringify(MAPS[2].boss)');
- assert.equal(e.run('MAPS[2].boss.hp'),858);assert.equal(e.run('MAPS[2].boss.atk'),84);assert.equal(e.run('MAPS[2].boss.def'),30);
- assert.equal(e.run('ui.monster.hpMax'),1047);assert.equal(e.run('ui.monster.atk'),101);assert.equal(e.run('ui.monster.def'),33);
- assert.equal(e.run('ui.monster.battleBaseAtk'),101);assert.equal(e.run('ui.monster.battleBaseDef'),33);
+ assert.equal(e.run('MAPS[2].boss.hp'),892);assert.equal(e.run('MAPS[2].boss.atk'),87);assert.equal(e.run('MAPS[2].boss.def'),30);
+ assert.equal(e.run('ui.monster.hpMax'),1088);assert.equal(e.run('ui.monster.atk'),104);assert.equal(e.run('ui.monster.def'),33);
+ assert.equal(e.run('ui.monster.battleBaseAtk'),104);assert.equal(e.run('ui.monster.battleBaseDef'),33);
  e.run('ui.monster.hp=ui.monster.hpMax*.25;updateGorthakPhase(ui.monster)');
- assert.equal(e.run('getGorthakEffectiveAtk(ui.monster)'),126);assert.equal(e.run('getGorthakEffectiveDef(ui.monster)'),23);
+ assert.equal(e.run('getGorthakEffectiveAtk(ui.monster)'),130);assert.equal(e.run('getGorthakEffectiveDef(ui.monster)'),23);
  assert.equal(e.run('JSON.stringify(MAPS[2].boss)'),template);
 });
 
@@ -754,12 +754,12 @@ test('Gorthak phase 1 performs two normals, telegraphs harmless Demolisher, then
 test('Gorthak phase 2 triggers once and cycles normal, Heavy 1.25x, telegraph and Demolisher without permanent ATK bonus',()=>{
  const e=gorthakBattle();e.run('var calls=[];calcDamage=(atk)=>{calls.push(atk);return 20};ui.monster.hp=Math.floor(ui.monster.hpMax*.65);updateGorthakPhase(ui.monster)');
  assert.equal(e.run('ui.monster.gorthakPhase'),2);assert.equal(e.run('ui.monster.gorthakPhase2Seen'),true);
- assert.equal(e.run('ui.monster.atk'),101);assert.match(e.run('battleLog.join("|")'),/FÚRIA DE GUERRA/);
+ assert.equal(e.run('ui.monster.atk'),104);assert.match(e.run('battleLog.join("|")'),/FÚRIA DE GUERRA/);
  gorthakAction(e);assert.equal(e.run('player.hp'),9980);
  gorthakAction(e);assert.equal(e.run('player.hp'),9955);
  const hp=e.run('player.hp');gorthakAction(e);assert.equal(e.run('player.hp'),hp);assert.equal(e.run('ui.monster.gorthakDemolisherPrepared'),true);
  gorthakAction(e);assert.equal(e.run('player.hp'),hp-36);assert.equal(e.run('ui.monster.gorthakCycle'),0);
- assert.equal(e.run('ui.monster.atk'),101);
+ assert.equal(e.run('ui.monster.atk'),104);
 });
 
 test('Gorthak Last Advance triggers once, cancels pending Demolisher, applies derived ATK/DEF and suppresses earlier specials',()=>{
@@ -767,8 +767,8 @@ test('Gorthak Last Advance triggers once, cancels pending Demolisher, applies de
  assert.equal(e.run('ui.monster.gorthakPhase'),3);assert.equal(e.run('ui.monster.gorthakPhase3Seen'),true);assert.equal(e.run('ui.monster.gorthakDemolisherPrepared'),false);
  assert.match(e.run('enemyBehaviorChip(ui.monster)'),/ÚLTIMO AVANÇO/);
  gorthakAction(e);gorthakAction(e);gorthakAction(e);
- assert.deepEqual(JSON.parse(e.run('JSON.stringify(attacks.map(a=>a.atk))')),[126,126,126]);
- assert.equal(e.run('ui.monster.atk'),101);assert.equal(e.run('ui.monster.def'),33);
+ assert.deepEqual(JSON.parse(e.run('JSON.stringify(attacks.map(a=>a.atk))')),[130,130,130]);
+ assert.equal(e.run('ui.monster.atk'),104);assert.equal(e.run('ui.monster.def'),33);
  assert.equal(e.run('getGorthakEffectiveDef(ui.monster)'),23);
  e.run('player.atk=100;calcDamage=(atk,def)=>def;playerAttack()');
  assert.equal(e.run('ui.monster.hp'),e.run('Math.floor(ui.monster.hpMax*.30)-23'));

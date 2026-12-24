@@ -6,9 +6,9 @@
    ========================================================= */
 const CLASSES = {
   mago:      { name:'Mago',      emoji:'🧙', tag:'Poder Arcano · Conjurador Lunar · Mago de Batalha', portrait:'assets/images/classes/mago.jpg', combatPortrait:'assets/images/characters/combat/mago.png',
-               baseHp:55, baseAtk:12, baseDef:3,  baseMp:40, baseMagia:14, baseAgi:3,  hpG:9,  atkG:2.9, defG:0.9, mpG:4.2, magiaG:3.1, agiG:0.3 },
+               baseHp:53, baseAtk:12, baseDef:3,  baseMp:40, baseMagia:14, baseAgi:3,  hpG:8.6,  atkG:2.9, defG:0.9, mpG:4.2, magiaG:3.1, agiG:0.3 },
   arqueiro:  { name:'Arqueiro',  emoji:'🏹', tag:'Precisão letal à distância', portrait:'assets/images/classes/arqueiro.jpg',
-               baseHp:70, baseAtk:10, baseDef:5,  baseMp:25, baseMagia:2, baseAgi:10, hpG:11, atkG:2.7, defG:1.4, mpG:2.6, magiaG:0.3, agiG:1.8 },
+               baseHp:64, baseAtk:10, baseDef:5,  baseMp:25, baseMagia:2, baseAgi:10, hpG:10.1, atkG:2.7, defG:1.4, mpG:2.6, magiaG:0.3, agiG:1.8 },
   guerreiro: { name:'Guerreiro', emoji:'⚔️', tag:'Aço e sangue na linha de frente', portrait:'assets/images/classes/guerreiro.jpg',
                baseHp:103, baseAtk:10,  baseDef:8,  baseMp:15, baseMagia:1, baseAgi:5,  hpG:15.1, atkG:2.5, defG:2.1, mpG:1.6, magiaG:0.2, agiG:0.8 },
   cavaleiro: { name:'Cavaleiro', emoji:'🛡️', tag:'Escudo e fé contra a escuridão', portrait:'assets/images/classes/cavaleiro.jpg',
@@ -198,8 +198,8 @@ const MAPS = [
       { id:'lobisomem_jovem',name:'Lobisomem Jovem', emoji:'🐾', portrait:'assets/images/enemies/forest/lobisomem_jovem_combat_v2.png', portraitLayout:'natural', hp:58, atk:11, def:4, xp:26, coinMin:8,  coinMax:14, tier:2 },
       { id:'lobisomem_feroz', name:'Lobisomem Feroz', emoji:'🐾', portrait:'assets/images/enemies/forest/lobisomem_feroz_combat_v2.png', portraitLayout:'natural', hp:75, atk:14, def:6, xp:35, coinMin:10, coinMax:18, tier:3 },
     ],
-    boss:{ id:'alfa_matilha', name:'Alfa da Matilha', emoji:'🐺', portrait:'assets/images/enemies/forest/alfa_matilha_combat_v2.png', portraitLayout:'natural', hp:276, atk:28, def:14, xp:130, coinMin:40, coinMax:60, isBoss:true },
-    miniBoss:{ id:'uivante_sombras', name:'Uivante das Sombras', emoji:'🐺', portrait:'assets/images/enemies/forest/uivante_sombras_combat_v2.png', portraitLayout:'natural', hp:205, atk:27, def:12, xp:85, coinMin:20, coinMax:30, isMiniBoss:true },
+    boss:{ id:'alfa_matilha', name:'Alfa da Matilha', emoji:'🐺', portrait:'assets/images/enemies/forest/alfa_matilha_combat_v2.png', portraitLayout:'natural', hp:287, atk:29, def:14, xp:130, coinMin:40, coinMax:60, isBoss:true },
+    miniBoss:{ id:'uivante_sombras', name:'Uivante das Sombras', emoji:'🐺', portrait:'assets/images/enemies/forest/uivante_sombras_combat_v2.png', portraitLayout:'natural', hp:213, atk:28, def:12, xp:85, coinMin:20, coinMax:30, isMiniBoss:true },
   },
   {
     name:'Pântano Podre', sub:'Domínio dos trolls e ogros', theme:'🧌', fam:'fam-troll', arenaBackground:'assets/images/backgrounds/pantano_podre_arena_v3_1.webp',
@@ -210,8 +210,8 @@ const MAPS = [
       { id:'ogro_menor',     name:'Ogro Menor', emoji:'👹', portrait:'assets/images/enemies/swamp/ogro_menor_combat_v3.png', portraitLayout:'natural', hp:135, atk:22, def:10, xp:65, coinMin:20, coinMax:30, tier:2 },
       { id:'ogro_guerra',    name:'Ogro de Guerra', emoji:'👹', portrait:'assets/images/enemies/swamp/ogro_guerra_combat_v3.png', portraitLayout:'natural', hp:160, atk:26, def:12, xp:78, coinMin:24, coinMax:36, tier:3 },
     ],
-    boss:{ id:'senhor_pantano', name:'Senhor do Pântano', emoji:'🧌', portrait:'assets/images/enemies/swamp/senhor_pantano_combat_v3.png', portraitLayout:'natural', hp:499, atk:50, def:24, xp:220, coinMin:80, coinMax:120, isBoss:true },
-    miniBoss:{ id:'devorador_charco', name:'Devorador do Charco', emoji:'🧌', portrait:'assets/images/enemies/swamp/devorador_charco_combat_v3.png', portraitLayout:'natural', hp:336, atk:48, def:18, xp:140, coinMin:45, coinMax:65, isMiniBoss:true },
+    boss:{ id:'senhor_pantano', name:'Senhor do Pântano', emoji:'🧌', portrait:'assets/images/enemies/swamp/senhor_pantano_combat_v3.png', portraitLayout:'natural', hp:529, atk:53, def:24, xp:220, coinMin:80, coinMax:120, isBoss:true },
+    miniBoss:{ id:'devorador_charco', name:'Devorador do Charco', emoji:'🧌', portrait:'assets/images/enemies/swamp/devorador_charco_combat_v3.png', portraitLayout:'natural', hp:349, atk:50, def:18, xp:140, coinMin:45, coinMax:65, isMiniBoss:true },
   },
   {
     arenaBackground:'assets/images/backgrounds/trincheiras_orc_arena.png', name:'Trincheiras Orc', sub:'Acampamento de guerra orc', theme:'👺', fam:'fam-orc',
@@ -222,7 +222,7 @@ const MAPS = [
       { id:'orc_capitao',  name:'Orc Capitão', emoji:'👺', portrait:'assets/images/enemies/trenches/orc_capitao_combat_v2.png', portraitLayout:'natural', hp:260, atk:44, def:19, xp:135, coinMin:44, coinMax:64, tier:2 },
       { id:'acougueiro_trincheira', name:'Açougueiro da Trincheira', emoji:'👺', portrait:'assets/images/enemies/trenches/orc_acougueiro_combat_v2.png', hp:460, atk:68, def:30, xp:240, coinMin:75, coinMax:105, tier:3 },
     ],
-    boss:{ id:'warlord_gorthak', name:'Warlord Gorthak', emoji:'👺', portrait:'assets/images/enemies/trenches/warlord_gorthak_combat.png', portraitLayout:'natural', hp:858, atk:84, def:30, xp:300, coinMin:150, coinMax:220, isBoss:true },
+    boss:{ id:'warlord_gorthak', name:'Warlord Gorthak', emoji:'👺', portrait:'assets/images/enemies/trenches/warlord_gorthak_combat.png', portraitLayout:'natural', hp:892, atk:87, def:30, xp:300, coinMin:150, coinMax:220, isBoss:true },
     miniBoss:{ id:'orc_xama', name:'Orc Xamã', emoji:'💀', portrait:'assets/images/enemies/trenches/orc_xama_transe.png', portraitLayout:'natural', hp:360, atk:48, def:20, xp:240, coinMin:75, coinMax:105, isMiniBoss:true },
   },
   {
@@ -235,9 +235,9 @@ const MAPS = [
       /* M72 — inversão aprovada: o Arauto passa a inimigo comum (tier 3, valores do antigo Vampiro Ancião comum). */
       { id:'arauto_draven',   name:'Arauto de Draven', emoji:'🧛', portrait:'assets/images/enemies/crypt/arauto_draven_combat_v1.webp', portraitLayout:'natural', hp:450, atk:72, def:32, xp:245, coinMin:90, coinMax:125, tier:3 },
     ],
-    boss:{ id:'lorde_draven', name:'Lorde Draven', emoji:'🧛‍♂️', portrait:'assets/images/enemies/crypt/lorde_draven_combat_v1.webp', portraitLayout:'natural', hp:1080, atk:114, def:48, xp:600, coinMin:300, coinMax:450, isBoss:true },
+    boss:{ id:'lorde_draven', name:'Lorde Draven', emoji:'🧛‍♂️', portrait:'assets/images/enemies/crypt/lorde_draven_combat_v1.webp', portraitLayout:'natural', hp:1145, atk:121, def:48, xp:600, coinMin:300, coinMax:450, isBoss:true },
     /* M72 — o Vampiro Ancião assume o papel de mini-chefe com os valores do antigo mini-chefe Arauto. */
-    miniBoss:{ id:'vampiro_anciao', name:'Vampiro Ancião', emoji:'🧛', portrait:'assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp', portraitLayout:'natural', hp:780, atk:110, def:45, xp:420, coinMin:160, coinMax:220, isMiniBoss:true },
+    miniBoss:{ id:'vampiro_anciao', name:'Vampiro Ancião', emoji:'🧛', portrait:'assets/images/enemies/crypt/vampiro_anciao_combat_v1.webp', portraitLayout:'natural', hp:811, atk:114, def:45, xp:420, coinMin:160, coinMax:220, isMiniBoss:true },
   },
 ];
 

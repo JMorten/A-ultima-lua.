@@ -34,7 +34,7 @@ test('Lobisomem Feroz V2 usa arte recortada e preserva atributos e Mordida Profu
 
 test('Alfa da Matilha V2 usa arte recortada e preserva atributos', () => {
   assert.match(game, /boss:\{ id:'alfa_matilha', name:'Alfa da Matilha'.*portrait:'assets\/images\/enemies\/forest\/alfa_matilha_combat_v2\.png'.*portraitLayout:'natural'/);
-  assert.match(game, /boss:\{ id:'alfa_matilha'.*hp:276, atk:28, def:14, xp:130, coinMin:40, coinMax:60, isBoss:true \}/);
+  assert.match(game, /boss:\{ id:'alfa_matilha'.*hp:287, atk:29, def:14, xp:130, coinMin:40, coinMax:60, isBoss:true \}/);
 
   const asset = 'assets/images/enemies/forest/alfa_matilha_combat_v2.png';
   assert.equal(sha256(asset), '6054B4A6238372BE1B8D5DA1B728ABA5ABBCB2357B179230D5C6E9A93D4FEC62');
@@ -81,7 +81,7 @@ test('Lobisomem Jovem V2 usa arte recortada e preserva atributos e Instinto de C
 
 test('Uivante das Sombras V2 usa arte recortada e preserva atributos e Golpe Brutal', () => {
   assert.match(game, /miniBoss:\{\s*id:'uivante_sombras'.*portrait:'assets\/images\/enemies\/forest\/uivante_sombras_combat_v2\.png'.*portraitLayout:'natural'/);
-  assert.match(game, /miniBoss:\{\s*id:'uivante_sombras'.*hp:205, atk:27, def:12, xp:85, coinMin:20, coinMax:30/);
+  assert.match(game, /miniBoss:\{\s*id:'uivante_sombras'.*hp:213, atk:28, def:12, xp:85, coinMin:20, coinMax:30/);
   assert.match(game, /m\.id==='uivante_sombras' && !m\.heavyPrepared/);
   assert.match(game, /m\.id==='uivante_sombras' && m\.heavyPrepared/);
   assert.match(game, /m\.atk = Math\.round\(m\.atk \* 1\.20\)/);

@@ -27,7 +27,7 @@ function search(minutes) {
   let st = fs.existsSync(OUT) && JSON.parse(fs.readFileSync(OUT)).busca;
   if (!st) st = { p: { atk: one(), hp: one(), def: one(), mini: [1, 1, 1, 1], boss: [1, 1, 1, 1] }, step: 0.16, done: false };
   const end = Date.now() + minutes * 60000;
-  const keys = [...['atk', 'hp', 'def'].flatMap(g => CLASSES.map(c => [g, c])), ...[0, 1, 2, 3].flatMap(i => [['boss', i], ['mini', i]])];
+  const keys = [...(process.env.SO_CHEFES ? [] : ['atk', 'hp', 'def']).flatMap(g => CLASSES.map(c => [g, c])), ...[0, 1, 2, 3].flatMap(i => [['boss', i], ['mini', i]])];
   let score = evaluate(st.p, 150).loss;
   while (!st.done && Date.now() < end) {
     let moved = false;
