@@ -86,20 +86,20 @@ test('Cripta M72: apresentação de combate e orientação (sem espelhamento) pa
   assert.ok(!/scaleX\(-1\)[^}]*\}/.test(css.split('M72 — Cripta')[1].split('/* Face the opponent')[0]),'sem espelhamento nos atores da Cripta');
 });
 
-test('Cripta M72: compatibilidade de saves — sem novos campos; vitórias não tocam outras progressões', () => {
+test('Cripta M72: compatibilidade de saves — contador próprio da Cripta (M74); vitórias não tocam outras progressões', () => {
   const run = game();
   const before = run('JSON.stringify(player)');
-  assert.ok(!/arauto|anciao|crypt|cripta/i.test(before),'save novo não referencia ids da Cripta');
+  assert.ok(!/arauto|anciao/i.test(before),'save novo não referencia ids de inimigos');
   const keys = run('Object.keys(player).sort().join()');
   run('ui.mapIndex=3; startBattle=()=>{};');
   for(let i=0;i<5;i++) run('handleVictory(MAPS[3].monsters[3])');
   run('handleVictory(MAPS[3].miniBoss)');
-  assert.equal(run('Object.keys(player).sort().join()'),keys,'nenhuma chave nova no personagem');
+  assert.equal(run('Object.keys(player).sort().join()'),keys,'vitórias não criam chaves além das de um save novo');
   assert.equal(run('player.defeatedBosses.includes(3)'),false,'mini-chefe não derrota o território');
   assert.equal(run('getForestProgress().commonKills'),0); assert.equal(run('getSwampProgress().commonKills'),0); assert.equal(run('getTrenchesProgress().commonKills'),0);
   run('handleVictory(MAPS[3].boss)');
   assert.equal(run('player.defeatedBosses.includes(3)'),true,'Lorde Draven segue como chefe territorial');
-  // Save legado com a lógica antiga continua carregável: não há estado persistido por inimigo.
+  // Save legado sem cryptProgress continua carregável.
   const legacy = JSON.parse(before); legacy.defeatedBosses = [0,1,2];
   assert.doesNotThrow(()=>run('Object.assign(player,'+JSON.stringify(legacy)+'); MAPS[3].miniBoss.id'));
 });

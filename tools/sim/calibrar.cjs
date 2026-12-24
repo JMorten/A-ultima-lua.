@@ -1,10 +1,10 @@
 'use strict';
-// Busca (em memória) multiplicadores para as metas aprovadas: chefe 65%, mini-chefe 85%.
+// Busca (em memória) multiplicadores para as metas aprovadas: chefe 50%, mini-chefe 75%.
 // Botões: poder, vida e defesa de cada classe; vida+ataque de cada chefe e mini-chefe.
 const fs = require('node:fs'), path = require('node:path');
 const { createEngine } = require('./engine.cjs');
 const { measure, PROFILES, CLASSES } = require('./run.cjs');
-const TARGET = { boss: 0.65, mini: 0.85 }, LEVELS = [4, 8, 12, 16], OUT = path.join(__dirname, 'calibracao.json');
+const TARGET = { boss: 0.50, mini: 0.75 }, LEVELS = [4, 8, 12, 16], OUT = path.join(__dirname, 'calibracao.json');
 function apply(p) {
   const e = createEngine();
   e.run(`(()=>{const p=${JSON.stringify(p)};

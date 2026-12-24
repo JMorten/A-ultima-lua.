@@ -454,6 +454,7 @@ function newPlayer(classKey){
     forestProgress:{ commonKills:0, miniBossDefeated:false, miniBossKills:0, discoveries:0 },
     swampProgress:{ commonKills:0, miniBossDefeated:false, miniBossKills:0 },
     trenchesProgress:{ commonKills:0, miniBossDefeated:false, miniBossKills:0 },
+    cryptProgress:{ commonKills:0, miniBossDefeated:false, miniBossKills:0 },
     inventory:[],
     consumables:{ hp:1, hp_medium:0, hp_major:0, mp:1, mp_medium:0, mp_major:0, xpbuff:0 },
     xpBuffUntil:0,
@@ -930,7 +931,31 @@ function isGorthakUnlocked(){
   const tp=getTrenchesProgress();
   return player.defeatedBosses.includes(2) || tp.miniBossDefeated || tp.miniBossKills>0;
 }
+// M74: Cripta Sangrenta — 14 comuns liberam o Vampiro Ancião (7 para repetir); ele libera Lorde Draven.
+function getCryptProgress(){
+  if(!player.cryptProgress) player.cryptProgress = { commonKills:0, miniBossDefeated:false, miniBossKills:0 };
+  ensureMiniBossKillCheckpoint(player.cryptProgress);
+  return player.cryptProgress;
+}
+function getCryptMiniBossTarget(){
+  const cp = getCryptProgress();
+  return cp.miniBossKills > 0 ? cp.commonKillsAtLastMiniBossVictory + 7 : 14;
+}
+function desafiarMiniBossCripta(){
+  const faltam = getCryptMiniBossTarget() - getCryptProgress().commonKills;
+  if(faltam>0){
+    popNotif({ eyebrow:'A CRIPTA SE CALA', title:'O Ancião ainda não desperta', sub:`Derrote mais ${faltam} criatura(s) da Cripta Sangrenta.` });
+    return;
+  }
+  startBattle(3, MAPS[3].miniBoss, false);
+}
+// Quem já venceu Draven antes da M74 mantém o acesso.
+function isDravenUnlocked(){ return player.defeatedBosses.includes(3) || getCryptProgress().miniBossDefeated; }
 function desafiarBossTerritorio(mapIndex){
+  if(mapIndex===3 && !isDravenUnlocked()){
+    popNotif({ eyebrow:'O TRONO ESTÁ SELADO', title:'Lorde Draven não se revela', sub:'Derrote o Vampiro Ancião primeiro.' });
+    return;
+  }
   if(mapIndex===2 && !isGorthakUnlocked()){
     popNotif({ eyebrow:'O COMANDANTE ESTÁ PROTEGIDO', title:'O caminho para Gorthak está selado', sub:'O ritual do Xamã ainda sustenta as defesas do comandante.' });
     return;
@@ -1305,6 +1330,13 @@ function advanceLucasExploration(){
   return !!(player.swampProgress && player.swampProgress.commonKills>=3);
 }
 function showLucasScene(scene){ui.lucasScene=scene;ui.mapIndex=1;ui.tab='mapa';render();}
+function hasForgedGear(){
+  return ['weapon','armor'].every(slot=>{
+    const recipe=RECIPE_DEFS[(slot==='weapon'?'forja_arma_':'forja_armadura_')+player.classKey];
+    const item=player.equipment[slot];
+    return !!(recipe && item && item.name===recipe.result.name);
+  });
+}
 function visitForge(){
   if(ui.mapIndex!==1 || ui.lucasScene || ui.inBattle || ui.locked || ui.monster || ui.romarResult ||
     hasPendingRomarDiscovery() || pendingForestEvent || document.querySelectorAll('.interactive-card').length || !getLucasProgress().forgeUnlocked)return;
@@ -1450,7 +1482,7 @@ function explorarMapa(mapIndex){
     return;
   }
   // T3 usa desafio direto, sem encontro aleatório duplicado na exploração.
-  if(mapIndex!==2 && map.miniBoss && Math.random() < MINI_BOSS_CHANCE){
+  if(mapIndex<2 && map.miniBoss && Math.random() < MINI_BOSS_CHANCE){
     startBattle(mapIndex, map.miniBoss, false);
     return;
   }
@@ -2650,6 +2682,21 @@ function handleVictory(m){
     }
   }
 
+  if(ui.mapIndex===3){
+    const cp = getCryptProgress();
+    if(m.isMiniBoss){
+      cp.miniBossKills++;
+      cp.commonKillsAtLastMiniBossVictory = cp.commonKills;
+      if(!cp.miniBossDefeated){
+        cp.miniBossDefeated = true;
+        popNotif({ eyebrow:'O TRONO SE ABRE', title:'Vampiro Ancião derrotado', sub:'Lorde Draven agora pode ser desafiado.' });
+      }
+    } else if(!m.isBoss){
+      cp.commonKills++;
+      if(cp.commonKills===getCryptMiniBossTarget()) popNotif({ eyebrow:'A CRIPTA DESPERTA', title:'O Vampiro Ancião pode ser desafiado', sub:'Os servos caíram. Enfrente-o quando estiver preparado.' });
+    }
+  }
+
   if(m.isBoss && !player.defeatedBosses.includes(ui.mapIndex)){
     player.defeatedBosses.push(ui.mapIndex);
     const nextMap = MAPS[ui.mapIndex+1];
@@ -2976,7 +3023,7 @@ function renderMapaTab(){
         <h4>${boss.name} <span class="boss-tag">${bossDefeated?'DERROTADO ✓':'CHEFE'}</span></h4>
         <div class="stats">HP ${boss.hp} · ATQ ${boss.atk} · DEF ${boss.def} · ${boss.xp} XP</div>
       </div>
-      <button class="fight-btn" ${((ui.mapIndex===0 && !getForestProgress().miniBossDefeated)||(ui.mapIndex===1 && !getSwampProgress().miniBossDefeated)||(ui.mapIndex===2 && !isGorthakUnlocked())) && !bossDefeated?'disabled':''} onclick="desafiarBossTerritorio(${ui.mapIndex})">${bossDefeated?'Desafiar de novo':(((ui.mapIndex===0 && !getForestProgress().miniBossDefeated)||(ui.mapIndex===1 && !getSwampProgress().miniBossDefeated)||(ui.mapIndex===2 && !isGorthakUnlocked()))?'Selado':'Desafiar')}</button>
+      <button class="fight-btn" ${((ui.mapIndex===0 && !getForestProgress().miniBossDefeated)||(ui.mapIndex===1 && !getSwampProgress().miniBossDefeated)||(ui.mapIndex===2 && !isGorthakUnlocked())||(ui.mapIndex===3 && !isDravenUnlocked())) && !bossDefeated?'disabled':''} onclick="desafiarBossTerritorio(${ui.mapIndex})">${bossDefeated?'Desafiar de novo':(((ui.mapIndex===0 && !getForestProgress().miniBossDefeated)||(ui.mapIndex===1 && !getSwampProgress().miniBossDefeated)||(ui.mapIndex===2 && !isGorthakUnlocked())||(ui.mapIndex===3 && !isDravenUnlocked()))?'Selado':'Desafiar')}</button>
     </div>
   `;
 
@@ -3035,6 +3082,25 @@ function renderMapaTab(){
     </div>`;
   })() : '';
 
+  const cryptProgressBox = ui.mapIndex===3 ? (()=>{
+    const cp=getCryptProgress();
+    const target=getCryptMiniBossTarget();
+    const need=cp.miniBossKills>0?7:14;
+    const kills=Math.max(0,Math.min(need,cp.commonKills-(target-need)));
+    const ready=cp.commonKills>=target;
+    return `<div class="explore-box" style="margin-bottom:14px;">
+      <div><b>${ready?'A CRIPTA DESPERTA':'A CRIPTA SE CALA'}</b></div>
+      <div>Criaturas abatidas: <b>${kills}/${need}</b> · Vampiro Ancião: <b>${ready?'DISPONÍVEL':'BLOQUEADO'}</b></div>
+      <button class="fight-btn" style="width:100%;margin-top:10px;" ${ready?'':'disabled'} onclick="desafiarMiniBossCripta()">${ready?'⚠️ Desafiar Vampiro Ancião':'🔒 Caçar na Cripta ('+kills+'/'+need+')'}</button>
+      <div style="margin-top:8px;">${isDravenUnlocked()?'O TRONO DE DRAVEN ESTÁ ABERTO':'O TRONO ESTÁ SELADO — derrote o Vampiro Ancião.'}</div>
+    </div>`;
+  })() : '';
+
+  // M74: avisa que o Senhor do Pântano espera o equipamento da forja.
+  const forgeHint = ui.mapIndex===1 && !player.defeatedBosses.includes(1) && getSwampProgress().miniBossDefeated && !hasForgedGear() ? `<div class="explore-box forge-hint" style="margin-bottom:14px;"><p style="margin:0;">${player.forgeProgress&&player.forgeProgress.lucas&&player.forgeProgress.lucas.forgeUnlocked
+      ? '<b>Lucas avisa:</b> “Não enfrente o Senhor do Pântano com ferro velho.” Fabrique e equipe a arma e a armadura na oficina (nível 5).'
+      : '<b>Marteladas ecoam na névoa.</b> Explore o pântano e encontre quem forja ali antes de enfrentar o Senhor.'}</p></div>` : '';
+
   const ownedFieldPotions = [
     ['hp','🧪 Menor +50',"usarConsumivelFora('hp')"],
     ['hp_medium','🧪 Rubra +120',"usarConsumivelFora('hp_medium')"],
@@ -3057,6 +3123,8 @@ function renderMapaTab(){
     ${forestProgressBox}
     ${swampProgressBox}
     ${trenchesProgressBox}
+    ${cryptProgressBox}
+    ${forgeHint}
     ${ui.mapIndex===1 && player.forgeProgress && player.forgeProgress.lucas && player.forgeProgress.lucas.forgeUnlocked ? '<div class="explore-box"><h3>FORJA</h3><p>Lucas, o Ferreiro Marcado</p><button class="enter-map-btn" onclick="visitForge()">VISITAR A OFICINA</button></div>' : ''}
     <div class="explore-box">
       <p style="color:var(--bone-dim);font-size:13.5px;margin:0 0 14px;">Os monstros da região aparecem aleatoriamente ao explorar — e nem tudo que se encontra na escuridão é uma criatura viva.</p>

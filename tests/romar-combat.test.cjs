@@ -103,7 +103,7 @@ test('temporary tools removed; later clue flow matches approved pacing over 300 
       if(i%40===39)run('player.romarDiscoveries={seen:["massacre"],pending:null,cooldown:0,clueAttempts:0,encounterAttempts:0}');
     }
     assert.equal(b('calls'),a('calls'));
-    assert.equal(b('delete player.trenchesProgress;JSON.stringify([player,forestEventCooldown,pendingForestEvent])'),a('delete player.trenchesProgress;JSON.stringify([player,forestEventCooldown,pendingForestEvent])'));
+    assert.equal(b('delete player.trenchesProgress;delete player.cryptProgress;JSON.stringify([player,forestEventCooldown,pendingForestEvent])'),a('delete player.trenchesProgress;JSON.stringify([player,forestEventCooldown,pendingForestEvent])'));
   }
 });
 

@@ -25,7 +25,7 @@ function normalizeCheckpoint(input){
   }
   if(p.defeatedBosses.some(id=>!Number.isInteger(id)||id<0||id>=MAPS.length)) throw new Error('Chefes inválidos');
   if(Object.values(p.consumables).some(n=>!Number.isInteger(n)||n<0))throw new Error('Consumíveis inválidos');
-  for(const key of ['forestProgress','swampProgress']){
+  for(const key of ['forestProgress','swampProgress','cryptProgress']){
     if(p[key]!==undefined && (!object(p[key]) || !Number.isInteger(p[key].commonKills) || p[key].commonKills<0))throw new Error('Progressão inválida');
   }
   const ids=new Set();

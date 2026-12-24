@@ -1091,7 +1091,7 @@ test('T3 exploration never randomly starts Shaman before or after availability; 
   e.run('player.'+progress+'.commonKills=14;'+handler+'()');
   assert.equal(e.run('ui.monster.id'),e.run('MAPS['+map+'].miniBoss.id'));
  }
- for(const map of [1,3]){
+ for(const map of [1]){
   const e=fresh();e.run('var rolls=[.99,0];Math.random=()=>rolls.length?rolls.shift():.99;explorarMapa('+map+')');
   assert.equal(e.run('ui.monster.id'),e.run('MAPS['+map+'].miniBoss.id'));
  }
